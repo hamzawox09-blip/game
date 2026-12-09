@@ -1,0 +1,155 @@
+{
+ "updated": "2026-12-09 15:53",
+ "accounts": [
+  {
+   "id": "1010",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: RU",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1009",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: AP",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1008",
+   "game": "Valorant",
+   "title": "Valorant | Rfr | 0 Skins | Level 20",
+   "bullets": [
+    "Region: NA",
+    "Device: PlayStation",
+    "Agents: 0-5",
+    "Knives: Other",
+    "Rank: Ranked Ready",
+    "Rfr"
+   ],
+   "price": 10.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1007",
+   "game": "Valorant",
+   "title": "Valorant | NA rfr | 0 Skins | Level 20",
+   "bullets": [
+    "Region: NA",
+    "Device: PC",
+    "Spent Points: 0-4.99K",
+    "Agents: 0-5",
+    "Rank: Ranked Ready",
+    "NA rfr"
+   ],
+   "price": 9.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1006",
+   "game": "Valorant",
+   "title": "Valorant | Rfr | Level 20/23 | 0 Skins",
+   "bullets": [
+    "Region: EU/TR/MENA/CIS",
+    "Device: PlayStation",
+    "Agents: 0-5",
+    "Knives: 0",
+    "Rank: Ranked Ready",
+    "Rfr"
+   ],
+   "price": 5.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1005",
+   "game": "Valorant",
+   "title": "Valorant | Rfr | Level 20/23 | 0 Skins",
+   "bullets": [
+    "Region: EU/TR/MENA/CIS",
+    "Device: Xbox",
+    "Agents: 0-5",
+    "Knives: 0",
+    "Rank: Other",
+    "Rfr"
+   ],
+   "price": 5.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1004",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: EU",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1003",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: LATAM",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1002",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: NA",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1001",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: Any",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  }
+ ]
+}
