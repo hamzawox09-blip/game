@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameBodo Accounts Marketplace</title>
+<meta name="claude:search" content="A game accounts marketplace website, similar to boosting and account shops, focused only on selling ready-to-play accounts. Visitors pick a game, filter by region, rank and price, open an account's details, add it to a cart and check out. Dark esports storefront with cobalt and lime accents, drawn rank emblems, a sell-your-account form and an FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident esports storefront
+   IDEA a game's in-client store: tabs per game, item cards with rank crests
+   PICTURE the live account catalogue itself, each card with a drawn rank emblem
+   COLOUR near-black / white ground, cobalt #2f5bff lead, lime #c6ff3d accent for price and buy
+   TYPE Chakra Petch 700 display + Inter text
+   LAYOUT laptop: filters left, grid right; phone: title, game tabs, grid, filters in a sheet */
+:root{color-scheme:light dark;--bg:light-dark(#f5f6fa,#0e0f13);--card:light-dark(#ffffff,#171920);--ink:light-dark(#10121a,#eef0f6);--mute:light-dark(#5b6072,#9aa0b4);--line:light-dark(#e2e4ec,#262935);--blue:#2f5bff;--lime:#c6ff3d;--limeink:#10121a;--red:#ff5a4e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.btn{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.buy{background:var(--lime);color:var(--limeink);border-color:var(--lime)}
+.pri{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font:700 22px "Chakra Petch",sans-serif;text-decoration:none;color:var(--ink)}
+.links{display:flex;gap:4px;flex-wrap:wrap;margin-right:auto}
+.links a{padding:10px 12px;border-radius:8px;color:var(--mute);text-decoration:none;font-weight:500}
+.links a:hover{color:var(--ink);background:var(--card)}
+.cartb{display:flex;align-items:center;gap:8px}
+.cnt{background:var(--lime);color:var(--limeink);border-radius:99px;padding:0 8px;font-size:13px;font-weight:700}
+@media(max-width:700px){.links{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="GameBodo home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9v14L16 30 3 23V9z" fill="#2f5bff"/><path d="M16 8l7 4v8l-7 4-7-4v-8z" fill="#c6ff3d"/><path d="M16 8v16l7-4v-8z" fill="#10121a" opacity=".18"/></svg>GameBodo</a>
+  <nav class="links" aria-label="Main"><a href="#shop">Accounts</a><a href="#how">How it works</a><a href="#sell">Sell an account</a><a href="#faq">FAQ</a></nav>
+  <button class="btn cartb" id="openCart" aria-label="Open cart">Cart <span class="cnt" id="cnt">0</span></button>
+</div></header>
+
+<style>
+.top{background:linear-gradient(180deg,color-mix(in srgb,var(--blue) 16%,var(--bg)),var(--bg))}
+.top .wrap{display:grid;gap:18px}
+.top h1{font-size:clamp(32px,4.6vw,50px)}
+.top p{margin:0;color:var(--mute);max-width:62ch}
+.search{display:flex;gap:8px;flex-wrap:wrap}
+.search input{flex:1 1 260px;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}
+.games{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.game{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.game[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.game i{width:10px;height:10px;border-radius:3px;transform:rotate(45deg)}
+.perks{display:flex;gap:10px 22px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin:0;padding:0;list-style:none}
+.perks li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--lime);margin-right:8px;transform:rotate(45deg)}
+</style>
+<section class="band top" id="top" style="padding-bottom:18px"><div class="wrap">
+  <h1>Ready-to-play game accounts, delivered in minutes</h1>
+  <p>Hand-leveled smurfs, ranked and skin accounts for the games you play. Every account comes with full access, an email change and a warranty.</p>
+  <div class="search"><input id="q" type="search" placeholder="Search champions, skins, agents…" aria-label="Search accounts"><button class="btn pri" id="goq">Search</button></div>
+  <div class="games" id="games" role="toolbar" aria-label="Choose a game"></div>
+  <ul class="perks"><li>Instant delivery</li><li>Full access + email change</li><li>14-day to lifetime warranty</li><li>Hand-leveled options</li></ul>
+</div></section>
+
+<style>
+.shop .wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;align-items:start}
+.filters{position:sticky;top:76px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:16px}
+.filters h3{font-size:18px}
+.fl label,.fl .lb{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-bottom:6px}
+.fl select,.fl input[type=number]{width:100%;min-height:44px;border-radius:9px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:14px}
+.chip[aria-pressed=true]{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 18%,var(--bg))}
+.tog{display:flex;align-items:center;gap:10px;font-size:15px;min-height:44px}
+.tog input{width:20px;height:20px;accent-color:var(--blue)}
+.range{display:flex;gap:8px;align-items:center}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.bar b{font-size:15px}
+.bar select{min-height:44px;border-radius:9px;border:1px solid var(--line);background:var(--card);padding:0 10px;font-size:16px}
+.note{font-size:13px;color:var(--mute)}
+.showf{display:none}
+@media(max-width:860px){.shop .wrap{grid-template-columns:minmax(0,1fr)}.filters{position:fixed;inset:auto 0 0 0;top:auto;z-index:40;border-radius:16px 16px 0 0;max-height:80vh;overflow:auto;transform:translateY(105%);transition:transform .25s}.filters.on{transform:none}.showf{display:inline-flex;align-items:center}}
+</style>
+<section class="band shop" id="shop" style="padding-top:12px"><div class="wrap">
+  <aside class="filters" id="filters" aria-label="Filters">
+    <div style="display:flex;justify-content:space-between;align-items:center"><h3>Filters</h3><button class="chip" id="reset">Reset</button></div>
+    <div class="fl"><label for="fReg">Region / server</label><select id="fReg"></select></div>
+    <div class="fl"><span class="lb">Rank</span><div class="chips" id="fRank"></div></div>
+    <div class="fl"><span class="lb">Price (USD)</span><div class="range"><input id="pMin" type="number" min="0" placeholder="Min" aria-label="Minimum price"><span>–</span><input id="pMax" type="number" min="0" placeholder="Max" aria-label="Maximum price"></div></div>
+    <div class="fl"><label for="fSkins">Minimum skins</label><select id="fSkins"><option value="0">Any</option><option value="10">10+</option><option value="50">50+</option><option value="150">150+</option></select></div>
+    <label class="tog"><input type="checkbox" id="fHand"> Hand-leveled only</label>
+    <label class="tog"><input type="checkbox" id="fLife"> Lifetime warranty only</label>
+    <button class="btn pri showf" id="closeF" style="justify-content:center">Show results</button>
+  </aside>
+  <div>
+    <div class="bar"><div><b id="count">0 accounts</b> <span class="note">Sample listings</span></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn showf" id="openF">Filters</button>
+      <select id="sort" aria-label="Sort"><option value="pop">Most popular</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="rank">Highest rank</option><option value="skins">Most skins</option></select></div></div>
+    <div class="grid" id="grid"></div>
+    <div style="text-align:center;margin-top:18px"><button class="btn" id="more">Show more</button></div>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ac{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px;transition:border-color .15s,transform .15s}
+.ac:hover{border-color:var(--blue);transform:translateY(-2px)}
+.ach{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.ach h3{font-size:18px}
+.meta{font-size:13px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.tag.g{background:color-mix(in srgb,var(--lime) 30%,var(--bg));border-color:transparent}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.stats div{background:var(--bg);border-radius:8px;padding:6px 2px}
+.stats b{display:block;font-size:16px}
+.stats span{font-size:12px;color:var(--mute)}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font:700 24px "Chakra Petch",sans-serif;white-space:nowrap}
+.foot .btn{min-height:40px;padding:0 12px}
+.empty{grid-column:1/-1;text-align:center;padding:40px;border:1px dashed var(--line);border-radius:14px;color:var(--mute)}
+</style>
+
+<style>
+.how{background:var(--blue);color:#fff}
+.how h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:22px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:color-mix(in srgb,#fff 10%,var(--blue));border-radius:14px;padding:18px;display:grid;gap:8px}
+.step svg{width:48px;height:48px}
+.step h3{font-size:20px}
+.step p{margin:0;opacity:.9}
+</style>
+<section class="band how" id="how"><div class="wrap">
+  <h2>How buying an account works</h2>
+  <div class="steps">
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="none" stroke="#c6ff3d" stroke-width="5"/><path d="M30 30l10 10" stroke="#c6ff3d" stroke-width="6" stroke-linecap="round"/></svg><h3>Pick your account</h3><p>Filter by game, region, rank and skins. Every listing shows exactly what you get.</p></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="5" fill="#c6ff3d"/><rect x="6" y="18" width="36" height="5" fill="#10121a" opacity=".35"/></svg><h3>Pay securely</h3><p>Checkout through a protected payment provider. Your order is held until the account is delivered.</p></div>
+    <div class="step"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26l10 10 22-24" fill="none" stroke="#c6ff3d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Play in minutes</h3><p>Login details arrive by email and in your dashboard. Change the email and password right away.</p></div>
+  </div>
+</div></section>
+
+<style>
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.tr{border-top:3px solid var(--ink);padding-top:12px}
+.tr h3{font-size:20px;margin-bottom:6px}
+.tr p{margin:0;color:var(--mute)}
+</style>
+<section class="band trust"><div class="wrap">
+  <div class="tr"><h3>Warranty on every account</h3><p>14 days included. Upgrade to lifetime cover at checkout for a replacement or refund if the account is lost.</p></div>
+  <div class="tr"><h3>Full access, first email</h3><p>Accounts come with the original email so you can take full ownership and lock them down.</p></div>
+  <div class="tr"><h3>Hand-leveled stock</h3><p>Hand-leveled accounts are played by people, not bots, to lower the risk of bans.</p></div>
+  <div class="tr"><h3>Support around the clock</h3><p>Live chat and email help with login, recovery and warranty claims.</p></div>
+</div></section>
+
+<style>
+.sell{background:var(--card);border-block:1px solid var(--line)}
+.sell .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start}
+.sell h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}
+.sell p{color:var(--mute);margin:0 0 10px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+form label{display:grid;gap:5px;font-size:14px;font-weight:600}
+form input,form select,form textarea{min-height:46px;border-radius:9px;border:1px solid var(--line);background:var(--bg);padding:8px 12px;font-size:16px;font-weight:400}
+form .full{grid-column:1/-1}
+#sellMsg{grid-column:1/-1;margin:0;font-weight:600}
+@media(max-width:760px){.sell .wrap,form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sell" id="sell"><div class="wrap">
+  <div><h2>Sell your account</h2><p>Send us the details. We review each account, give you an offer, and pay once it passes our checks.</p><p>We don't ask for passwords at this step.</p></div>
+  <form id="sellF">
+    <label>Game<select id="sGame" required></select></label>
+    <label>Region<input id="sReg" required placeholder="EUW, NA, MENA…"></label>
+    <label>Current rank<input id="sRank" placeholder="e.g. Diamond II"></label>
+    <label>Skins<input id="sSkins" type="number" min="0" placeholder="0"></label>
+    <label class="full">Your email<input id="sMail" type="email" required placeholder="you@example.com"></label>
+    <label class="full">Anything else<textarea id="sNote" rows="3" placeholder="Rare skins, first email available, past bans…"></textarea></label>
+    <button class="btn buy full" type="submit">Get an offer</button>
+    <p id="sellMsg" role="status"></p>
+  </form>
+</div></section>
+
+<style>
+.faq h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:16px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:600;font-size:17px;cursor:pointer;min-height:28px}
+.faq p{color:var(--mute);margin:8px 0 0;max-width:70ch}
+footer{background:#0b0c10;color:#cfd3e0}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+footer h3{color:#fff;font-size:17px;margin-bottom:8px}
+footer a{color:#cfd3e0;display:block;padding:3px 0;text-decoration:none}
+footer small{grid-column:1/-1;color:#8a90a3}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Questions buyers ask</h2>
+  <details open><summary>How fast is delivery?</summary><p>Accounts marked instant are delivered automatically right after payment. Custom orders take up to 24 hours.</p></details>
+  <details><summary>Is buying an account allowed by the game?</summary><p>Most publishers' terms forbid buying or selling accounts, and an account can be suspended or recovered by its first owner. That's why every purchase carries a warranty.</p></details>
+  <details><summary>What does the warranty cover?</summary><p>If the account is banned, recovered or doesn't match its listing during the warranty, we replace it or refund you.</p></details>
+  <details><summary>Can I change the email and password?</summary><p>Yes. Accounts with full access include the original email, so you can change both right away.</p></details>
+  <details><summary>What payment methods do you take?</summary><p>Cards, PayPal and crypto through our payment provider. We never see your card number.</p></details>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><h3>GameBodo</h3><span>Game accounts marketplace</span></div>
+  <div><h3>Shop</h3><a href="#shop">All accounts</a><a href="#sell">Sell an account</a></div>
+  <div><h3>Help</h3><a href="#faq">FAQ</a><a href="#how">How it works</a></div>
+  <div><h3>Contact</h3><span>support@gamebodo.store</span></div>
+  <small>Sample store. Listings, prices and contact details are examples. Not affiliated with any game publisher.</small>
+</div></footer>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(5,6,10,.6);z-index:50;display:none}
+.ov.on{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--card);z-index:60;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px;border-bottom:1px solid var(--line)}
+.dl{flex:1;overflow:auto;padding:12px 16px;display:grid;gap:10px;align-content:start}
+.ci{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px}
+.ci small{color:var(--mute);display:block}
+.df{padding:16px;border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px}
+.modal{position:fixed;z-index:70;left:50%;top:50%;transform:translate(-50%,-50%);width:min(640px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;background:var(--card);border-radius:16px;padding:20px;display:none}
+.modal.on{display:block}
+.mh{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:14px;align-items:center;margin-bottom:14px}
+.mh h2{font-size:26px}
+.x{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:20px}
+.list{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.opt{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.opt input{width:20px;height:20px;accent-color:var(--blue)}
+.opt span{margin-left:auto;font-weight:700;white-space:nowrap}
+#coMsg{font-weight:600;margin:10px 0 0}
+</style>
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="dh"><h2 style="font-size:22px">Your cart</h2><button class="x" id="closeCart" aria-label="Close cart">×</button></div>
+  <div class="dl" id="cartList"></div>
+  <div class="df"><div class="tot"><span>Total</span><span id="cartTot">$0.00</span></div>
+    <label style="display:grid;gap:5px;font-size:14px;font-weight:600">Delivery email<input id="coMail" type="email" placeholder="you@example.com" style="min-height:46px;border-radius:9px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px"></label>
+    <button class="btn buy" id="checkout">Checkout</button><p id="coMsg" role="status"></p></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"></div>
+
+<script>
+{
+const GAMES=[
+ {id:"lol",n:"League of Legends",c:"#c8aa6e",reg:["EUW","EUNE","NA","TR","BR","OCE"],ranks:["Unranked","Iron","Bronze","Silver","Gold","Platinum","Emerald","Diamond","Master","Grandmaster","Challenger"],unit:"champions"},
+ {id:"val",n:"Valorant",c:"#ff5a4e",reg:["EU","NA","AP","KR","BR"],ranks:["Unranked","Iron","Bronze","Silver","Gold","Platinum","Diamond","Ascendant","Immortal","Radiant"],unit:"agents"},
+ {id:"tft",n:"Teamfight Tactics",c:"#e0b44a",reg:["EUW","NA","EUNE","OCE"],ranks:["Unranked","Iron","Bronze","Silver","Gold","Platinum","Emerald","Diamond","Master"],unit:"little legends"},
+ {id:"cs2",n:"Counter-Strike 2",c:"#f39c32",reg:["Global"],ranks:["Unranked","Silver","Gold Nova","Master Guardian","Legendary Eagle","Supreme","Global Elite"],unit:"medals"},
+ {id:"wr",n:"Wild Rift",c:"#3ec6e0",reg:["EU","NA","SEA","MENA"],ranks:["Unranked","Iron","Bronze","Silver","Gold","Platinum","Emerald","Diamond","Master","Grandmaster","Challenger"],unit:"champions"},
+ {id:"fn",n:"Fortnite",c:"#9d6bff",reg:["Global"],ranks:["Unranked","Bronze","Silver","Gold","Platinum","Diamond","Elite","Champion","Unreal"],unit:"outfits"}
+];
+const TIER=["#8c8f99","#6f5d55","#a4683f","#9fb0bf","#e0b44a","#4fb3a9","#2fbf71","#5b8cff","#b65cff","#ff5a4e","#f5d36b"];
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const pick=a=>a[Math.floor(rnd()*a.length)];
+const ITEMS=[];let id=1000;
+for(const g of GAMES){for(let i=0;i<26;i++){
+  const r=Math.floor(rnd()**1.4*g.ranks.length);const hand=rnd()<.45;
+  const skins=Math.floor(rnd()**2*(r+1)*40);const lvl=g.id==="cs2"?Math.floor(5+rnd()*35):Math.floor(30+rnd()*(r+1)*25);
+  const base=[6,9,12,16,22,30,42,60,110,220,480][Math.min(r,10)];
+  const price=Math.round((base+skins*.35+(hand?8:0))*(0.85+rnd()*.4))-0.01;
+  ITEMS.push({id:++id,g:g.id,reg:pick(g.reg),r,rank:g.ranks[r],hand,skins,lvl,owned:Math.floor(20+rnd()*(g.id==="lol"||g.id==="wr"?140:25)),be:Math.floor(rnd()*40000),inst:rnd()<.8,life:rnd()<.35,price,pop:rnd(),full:rnd()<.85});
+}}
+const S={g:"lol",q:"",reg:"",ranks:new Set(),min:"",max:"",skins:0,hand:false,life:false,sort:"pop",shown:12};
+let cart=[];try{cart=JSON.parse(localStorage.getItem("accsouk-cart")||"[]")}catch(e){}
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=n=>"$"+n.toFixed(2);
+const G=id=>GAMES.find(g=>g.id===id);
+const crest=(it,sz)=>{const g=G(it.g);const t=Math.round(it.r/(g.ranks.length-1)*10);const c=TIER[t];const top=it.r>=g.ranks.length-2;
+ return `<svg width="${sz}" height="${sz}" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3 57 16v28L32 61 7 44V16z" fill="${c}"/><path d="M32 3 57 16v28L32 61z" fill="#000" opacity=".18"/><path d="M32 13 47 21v19L32 50 17 40V21z" fill="#10121a" opacity=".55"/>${top?'<path d="M18 9l7 7 7-11 7 11 7-7-3 13H21z" fill="#c6ff3d"/>':''}<text x="32" y="38" text-anchor="middle" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15" fill="#fff">${it.r===0?"—":esc(it.rank.slice(0,2).toUpperCase())}</text></svg>`};
+
+function games(){$("#games").innerHTML=GAMES.map(g=>`<button class="game" data-g="${g.id}" aria-pressed="${g.id===S.g}"><i style="background:${g.c}"></i>${g.n}</button>`).join("")}
+function filters(){const g=G(S.g);
+ $("#fReg").innerHTML=`<option value="">All regions</option>`+g.reg.map(r=>`<option${r===S.reg?" selected":""}>${r}</option>`).join("");
+ $("#fRank").innerHTML=g.ranks.map((r,i)=>`<button class="chip" data-r="${i}" aria-pressed="${S.ranks.has(i)}">${r}</button>`).join("")}
+function list(){const q=S.q.toLowerCase();let a=ITEMS.filter(it=>it.g===S.g&&(!S.reg||it.reg===S.reg)&&(!S.ranks.size||S.ranks.has(it.r))&&(S.min===""||it.price>=+S.min)&&(S.max===""||it.price<=+S.max)&&it.skins>=S.skins&&(!S.hand||it.hand)&&(!S.life||it.life)&&(!q||(it.rank+" "+it.reg+" "+it.id).toLowerCase().includes(q)));
+ const f={pop:(x,y)=>y.pop-x.pop,lo:(x,y)=>x.price-y.price,hi:(x,y)=>y.price-x.price,rank:(x,y)=>y.r-x.r,skins:(x,y)=>y.skins-x.skins}[S.sort];return a.sort(f)}
+function card(it){const g=G(it.g);return `<article class="ac"><div class="ach">${crest(it,64)}<div><h3>${esc(it.rank)} · ${esc(it.reg)}</h3><div class="meta">#${it.id} · ${it.g==="cs2"?"Profile rank "+it.lvl:"Level "+it.lvl}</div></div></div>
+ <div class="tags">${it.inst?'<span class="tag g">Instant</span>':'<span class="tag">Within 24h</span>'}${it.hand?'<span class="tag">Hand-leveled</span>':''}${it.full?'<span class="tag">Full access</span>':''}${it.life?'<span class="tag g">Lifetime warranty</span>':''}</div>
+ <div class="stats"><div><b>${it.skins}</b><span>skins</span></div><div><b>${it.owned}</b><span>${g.unit}</span></div><div><b>${it.lvl}</b><span>level</span></div></div>
+ <div class="foot"><span class="price">${money(it.price)}</span><span style="display:flex;gap:6px"><button class="btn" data-v="${it.id}">Details</button><button class="btn buy" data-a="${it.id}">Add</button></span></div></article>`}
+function render(){const a=list();$("#count").textContent=a.length+" accounts";
+ $("#grid").innerHTML=a.length?a.slice(0,S.shown).map(card).join(""):`<div class="empty">No accounts match these filters. <button class="btn" id="clr">Clear filters</button></div>`;
+ $("#more").style.display=a.length>S.shown?"":"none"}
+function saveCart(){try{localStorage.setItem("accsouk-cart",JSON.stringify(cart))}catch(e){}}
+function drawCart(){const its=cart.map(c=>({...ITEMS.find(i=>i.id===c.id),lifeAdd:c.life})).filter(i=>i.id);
+ $("#cnt").textContent=its.length;
+ $("#cartList").innerHTML=its.length?its.map(it=>`<div class="ci">${crest(it,44)}<div><b>${esc(G(it.g).n)}</b><small>${esc(it.rank)} · ${esc(it.reg)} · #${it.id}${it.lifeAdd?" · lifetime warranty":""}</small></div><div style="text-align:right"><b>${money(it.price+(it.lifeAdd?it.price*.2:0))}</b><br><button class="chip" data-rm="${it.id}">Remove</button></div></div>`).join(""):`<p class="note">Your cart is empty.</p>`;
+ $("#cartTot").textContent=money(its.reduce((s,it)=>s+it.price+(it.lifeAdd?it.price*.2:0),0))}
+function add(idn,life){if(!cart.some(c=>c.id===idn))cart.push({id:idn,life:!!life});saveCart();drawCart();openCart()}
+function openCart(){closeModal();$("#drawer").classList.add("on");$("#ov").classList.add("on");$("#coMsg").textContent=""}
+function closeAll(){$("#drawer").classList.remove("on");$("#filters").classList.remove("on");closeModal();$("#ov").classList.remove("on")}
+function closeModal(){$("#modal").classList.remove("on")}
+function view(idn){const it=ITEMS.find(i=>i.id===idn),g=G(it.g);
+ const sk=Array.from({length:Math.min(it.skins,8)},(_,i)=>`<span class="tag">Skin ${i+1}</span>`).join("")+(it.skins>8?`<span class="tag">+${it.skins-8} more</span>`:"");
+ $("#modal").innerHTML=`<div class="mh">${crest(it,88)}<div><h2 id="mTitle">${esc(g.n)}</h2><div class="meta">${esc(it.rank)} · ${esc(it.reg)} · #${it.id}</div></div><button class="x" id="mx" aria-label="Close">×</button></div>
+ <div class="stats" style="margin-bottom:12px"><div><b>${it.skins}</b><span>skins</span></div><div><b>${it.owned}</b><span>${g.unit}</span></div><div><b>${it.lvl}</b><span>level</span></div></div>
+ <div class="tags" style="margin-bottom:10px">${it.inst?'<span class="tag g">Instant delivery</span>':'<span class="tag">Delivered within 24h</span>'}${it.hand?'<span class="tag">Hand-leveled</span>':'<span class="tag">Leveled</span>'}${it.full?'<span class="tag">Full access + first email</span>':'<span class="tag">Login access</span>'}<span class="tag">No previous bans</span></div>
+ <b>Skins on this account</b><div class="list">${sk||'<span class="note">No skins</span>'}</div>
+ <label class="opt"><input type="radio" name="w" value="0" checked> 14-day warranty <span>Included</span></label>
+ <label class="opt"><input type="radio" name="w" value="1"${it.life?" checked":""}> Lifetime warranty <span>${it.life?"Included":"+"+money(it.price*.2)}</span></label>
+ <div class="foot" style="margin-top:14px"><span class="price">${money(it.price)}</span><button class="btn buy" id="mAdd">Add to cart</button></div>`;
+ $("#modal").classList.add("on");$("#ov").classList.add("on");
+ $("#mx").onclick=closeAll;$("#mAdd").onclick=()=>{const l=$('#modal input[name=w]:checked').value==="1"&&!it.life;add(idn,l)}}
+
+$("#games").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;S.g=b.dataset.g;S.reg="";S.ranks.clear();S.shown=12;games();filters();render()});
+$("#fRank").addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(!b)return;const r=+b.dataset.r;S.ranks.has(r)?S.ranks.delete(r):S.ranks.add(r);b.setAttribute("aria-pressed",S.ranks.has(r));render()});
+$("#fReg").onchange=e=>{S.reg=e.target.value;render()};
+$("#pMin").oninput=e=>{S.min=e.target.value;render()};$("#pMax").oninput=e=>{S.max=e.target.value;render()};
+$("#fSkins").onchange=e=>{S.skins=+e.target.value;render()};
+$("#fHand").onchange=e=>{S.hand=e.target.checked;render()};$("#fLife").onchange=e=>{S.life=e.target.checked;render()};
+$("#sort").onchange=e=>{S.sort=e.target.value;render()};
+const doQ=()=>{S.q=$("#q").value.trim();S.shown=12;render();$("#shop").scrollIntoView({behavior:"smooth"})};
+$("#goq").onclick=doQ;$("#q").addEventListener("keydown",e=>{if(e.key==="Enter")doQ()});
+function resetF(){Object.assign(S,{q:"",reg:"",min:"",max:"",skins:0,hand:false,life:false,shown:12});S.ranks.clear();$("#q").value="";$("#pMin").value="";$("#pMax").value="";$("#fSkins").value="0";$("#fHand").checked=false;$("#fLife").checked=false;filters();render()}
+$("#reset").onclick=resetF;
+$("#more").onclick=()=>{S.shown+=12;render()};
+$("#grid").addEventListener("click",e=>{const v=e.target.closest("[data-v]"),a=e.target.closest("[data-a]");if(v)view(+v.dataset.v);if(a){const it=ITEMS.find(i=>i.id===+a.dataset.a);add(it.id,false)}if(e.target.id==="clr")resetF()});
+$("#cartList").addEventListener("click",e=>{const b=e.target.closest("[data-rm]");if(!b)return;cart=cart.filter(c=>c.id!==+b.dataset.rm);saveCart();drawCart()});
+$("#openCart").onclick=openCart;$("#closeCart").onclick=closeAll;$("#ov").onclick=closeAll;
+$("#openF").onclick=()=>{$("#filters").classList.add("on");$("#ov").classList.add("on")};$("#closeF").onclick=closeAll;
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
+$("#checkout").onclick=()=>{const m=$("#coMail").value.trim();const msg=$("#coMsg");
+ if(!cart.length){msg.textContent="Add an account first.";return}
+ if(!/^\S+@\S+\.\S+$/.test(m)){msg.textContent="Enter a valid email for delivery.";return}
+ msg.textContent="Order ready. Connect a payment provider (Stripe, PayPal…) to take real payments; this sample store doesn't charge anything."};
+$("#sGame").innerHTML=GAMES.map(g=>`<option>${g.n}</option>`).join("");
+$("#sellF").addEventListener("submit",e=>{e.preventDefault();$("#sellMsg").textContent="Thanks. In the live store this request goes to your review team; nothing was sent from this sample."});
+games();filters();render();drawCart();
+}
+</script>
+</body>
+</html>
