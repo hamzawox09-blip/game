@@ -48,7 +48,7 @@ button{cursor:pointer}
 .top .wrap{display:grid;gap:16px}
 .top h1{font-size:clamp(32px,4.6vw,50px)}
 .top p{margin:0;color:var(--mute);max-width:62ch}
-.games{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.game.soon{opacity:.6}.games{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
 .game{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:600;white-space:nowrap}
 .game[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .game small{opacity:.7;font-weight:500}
@@ -207,15 +207,20 @@ function list(){const q=S.q.toLowerCase();
  const a=ALL.filter(x=>(!S.g||x.game===S.g)&&(S.min===""||x.price>=+S.min)&&(S.max===""||x.price<=+S.max)&&(!q||(x.game+" "+x.title+" "+x.bullets.join(" ")+" "+x.id).toLowerCase().includes(q)));
  if(S.sort==="lo")a.sort((x,y)=>x.price-y.price);else if(S.sort==="hi")a.sort((x,y)=>y.price-x.price);else a.sort((x,y)=>y.n-x.n);
  return a}
+const CATS=["Fortnite","Valorant","Rainbow Six Siege X","League of Legends","Grand Theft Auto 5","Apex Legends","Minecraft","Rocket League","Discord","Raid: Shadow Legends","Old School RuneScape","Genshin Impact"];
+const ALIAS={"rainbowsixsiege":"Rainbow Six Siege X","rainbowsix":"Rainbow Six Siege X","r6":"Rainbow Six Siege X","r6s":"Rainbow Six Siege X","lol":"League of Legends","gta5":"Grand Theft Auto 5","gtav":"Grand Theft Auto 5","grandtheftautov":"Grand Theft Auto 5","gtaonline":"Grand Theft Auto 5","osrs":"Old School RuneScape","oldschoolrunescape":"Old School RuneScape","runescape":"Old School RuneScape","raidshadowlegends":"Raid: Shadow Legends","genshin":"Genshin Impact"};
+const nk=g=>String(g).toLowerCase().replace(/[^a-z0-9]/g,"");
+function canon(g){const k=nk(g);const c=CATS.find(x=>nk(x)===k);if(c)return c;if(ALIAS[k])return ALIAS[k];const h=CATS.find(x=>k.length>3&&(nk(x).startsWith(k)||k.startsWith(nk(x))));return h||g}
 function tabs(){const c={};ALL.forEach(x=>c[x.game]=(c[x.game]||0)+1);
- const gs=Object.keys(c).sort((a,b)=>c[b]-c[a]);
- $("#games").innerHTML=[`<button class="game" data-g="" aria-pressed="${S.g===""}">All <small>${ALL.length}</small></button>`].concat(gs.map(g=>`<button class="game" data-g="${esc(g)}" aria-pressed="${S.g===g}">${esc(g)} <small>${c[g]}</small></button>`)).join("")}
+ const extra=Object.keys(c).filter(g=>!CATS.includes(g)).sort((a,b)=>c[b]-c[a]);
+ const gs=CATS.concat(extra);
+ $("#games").innerHTML=[`<button class="game" data-g="" aria-pressed="${S.g===""}">All <small>${ALL.length}</small></button>`].concat(gs.map(g=>`<button class="game${c[g]?"":" soon"}" data-g="${esc(g)}" aria-pressed="${S.g===g}">${esc(g)} <small>${c[g]||0}</small></button>`)).join("")}
 function card(a){return `<article class="ac"><div class="ach">${badge(a.game,52)}<div><h3>${esc(a.title)}</h3><div class="meta">${esc(a.game)} · #${esc(a.id)}</div></div></div>
  <ul class="bl">${a.bullets.slice(0,4).map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
  <div class="foot"><span class="price">${money(a.price)}</span><span style="display:flex;gap:6px"><button class="btn" data-v="${esc(a.id)}">Details</button><button class="btn" data-a="${esc(a.id)}" aria-label="Add to cart">+ Cart</button><a class="btn buy" href="${wa(buyMsg(a))}" target="_blank" rel="noopener">Buy</a></span></div></article>`}
 function render(){const a=list();
  $("#count").textContent=a.length+(a.length===1?" account":" accounts");$("#upd").textContent=UPD?"Updated "+UPD:"";
- $("#grid").innerHTML=a.length?a.slice(0,S.shown).map(card).join(""):`<div class="empty"><span>${ALL.length?"No accounts match your search.":"No accounts listed right now. New ones are added regularly."}</span><a class="btn wa" href="https://wa.me/${WA}" target="_blank" rel="noopener">Ask us on WhatsApp</a></div>`;
+ $("#grid").innerHTML=a.length?a.slice(0,S.shown).map(card).join(""):`<div class="empty"><span>${S.g&&!ALL.some(x=>x.game===S.g)?"No "+esc(S.g)+" accounts in stock right now. Ask us on WhatsApp and we will find one for you.":ALL.length?"No accounts match your search.":"No accounts listed right now. New ones are added regularly."}</span><a class="btn wa" href="https://wa.me/${WA}" target="_blank" rel="noopener">Ask us on WhatsApp</a></div>`;
  $("#more").hidden=a.length<=S.shown}
 function saveCart(){try{localStorage.setItem("gamebodo-cart",JSON.stringify(cart))}catch(e){}}
 function drawCart(){const its=cart.map(i=>ALL.find(a=>a.id===i)).filter(Boolean);
@@ -247,7 +252,7 @@ $("#sellF").addEventListener("submit",e=>{e.preventDefault();const v=k=>$(k).val
  const u=wa(t);const w=window.open(u,"_blank");if(!w)location.href=u;$("#sellMsg").textContent="Opening WhatsApp…"});
 
 fetch("accounts.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
- ALL=(j.accounts||[]).map(a=>({id:String(a.id),n:+a.id||0,game:String(a.game||"Other"),title:String(a.title||"Account"),bullets:(Array.isArray(a.bullets)?a.bullets:[]).map(String),price:Number(a.price)||0})).filter(a=>a.price>0);
+ ALL=(j.accounts||[]).map(a=>({id:String(a.id),n:+a.id||0,game:canon(a.game||"Other"),title:String(a.title||"Account"),bullets:(Array.isArray(a.bullets)?a.bullets:[]).map(String),price:Number(a.price)||0})).filter(a=>a.price>0);
  UPD=j.updated||"";cart=cart.filter(i=>ALL.some(a=>a.id===i));saveCart();tabs();render();drawCart()
 }).catch(()=>{$("#count").textContent="Accounts";$("#grid").innerHTML=`<div class="empty"><span>We couldn't load the list. Please try again in a moment.</span><a class="btn wa" href="https://wa.me/${WA}" target="_blank" rel="noopener">Ask us on WhatsApp</a></div>`;drawCart()});
 }
