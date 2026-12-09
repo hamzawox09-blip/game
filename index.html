@@ -254,7 +254,7 @@ $("#sellF").addEventListener("submit",e=>{e.preventDefault();const v=k=>$(k).val
 fetch("accounts.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
  ALL=(j.accounts||[]).map(a=>({id:String(a.id),n:+a.id||0,game:canon(a.game||"Other"),title:String(a.title||"Account"),bullets:(Array.isArray(a.bullets)?a.bullets:[]).map(String),price:Number(a.price)||0})).filter(a=>a.price>0);
  UPD=j.updated||"";cart=cart.filter(i=>ALL.some(a=>a.id===i));saveCart();tabs();render();drawCart()
-}).catch(()=>{$("#count").textContent="Accounts";$("#grid").innerHTML=`<div class="empty"><span>We couldn't load the list. Please try again in a moment.</span><a class="btn wa" href="https://wa.me/${WA}" target="_blank" rel="noopener">Ask us on WhatsApp</a></div>`;drawCart()});
+}).catch(()=>{ALL=[];tabs();render();drawCart()});
 }
 </script>
 </body>
