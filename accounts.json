@@ -1,6 +1,155 @@
 {
- "updated": "2026-12-09 15:53",
+ "updated": "2026-12-09 15:58",
  "accounts": [
+  {
+   "id": "1020",
+   "game": "Valorant",
+   "title": "Valorant | Riot EU | Germany | League of Legends",
+   "bullets": [
+    "Server: EU",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Riot EU",
+    "Germany"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1019",
+   "game": "Valorant",
+   "title": "Valorant | Riot UA | League of Legends",
+   "bullets": [
+    "Server: Any",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "In stock: 1 pcs.",
+    "Riot UA"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1018",
+   "game": "Valorant",
+   "title": "Valorant | Ascendant",
+   "bullets": [
+    "Region: AP",
+    "Device: PC",
+    "Agents: 0-5",
+    "Knives: 1-4",
+    "Rank: Other",
+    "Ascendant"
+   ],
+   "price": 26.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1017",
+   "game": "Valorant",
+   "title": "Valorant | EU Diamond | 0 Skins",
+   "bullets": [
+    "Region: EU/TR/MENA/CIS",
+    "Device: PC",
+    "Agents: 0-5",
+    "Knives: Other",
+    "Rank: Other",
+    "EU Diamond"
+   ],
+   "price": 20.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1016",
+   "game": "Valorant",
+   "title": "Valorant | EU Diamond | 0 Skins",
+   "bullets": [
+    "Region: EU/TR/MENA/CIS",
+    "Device: PC",
+    "Spent Points: Other",
+    "Agents: 0-5",
+    "Weapon Skins: 0 Skins",
+    "EU Diamond"
+   ],
+   "price": 20.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1015",
+   "game": "Valorant",
+   "title": "Valorant | Diamond",
+   "bullets": [
+    "Region: AP",
+    "Device: PC",
+    "Knives: Other",
+    "Rank: Diamond",
+    "Agents: 0-5",
+    "Diamond"
+   ],
+   "price": 77.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1014",
+   "game": "Valorant",
+   "title": "Valorant | Riot LATAM | Mexico | League of Legends",
+   "bullets": [
+    "Server: LATAM",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "In stock: 9 pcs.",
+    "Riot LATAM"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1013",
+   "game": "Valorant",
+   "title": "Valorant | Ready-made account | Turkey | Native mail",
+   "bullets": [
+    "Server: TR",
+    "Rank: Ranked locked",
+    "Agents quantity: -1",
+    "Skins quantity: -1",
+    "Ready-made account",
+    "Turkey"
+   ],
+   "price": 6.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1012",
+   "game": "Valorant",
+   "title": "Valorant | AUTOMATIC ISSUE Dummy GEO MIX MAIL OUTLOOK WHOLESALE IN THE",
+   "bullets": [
+    "Server: Any",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "AUTOMATIC ISSUE Dummy GEO MIX MAIL OUTLOOK WHOLESALE IN THE DESCRIPTION"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1011",
+   "game": "Valorant",
+   "title": "Valorant | Automatic Issue | Dummy | Geo",
+   "bullets": [
+    "Server: TR",
+    "Rank: Ranked locked",
+    "Agents quantity: 1",
+    "Skins quantity: 1",
+    "Automatic Issue",
+    "Dummy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-09"
+  },
   {
    "id": "1010",
    "game": "Valorant",
