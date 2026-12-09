@@ -56,7 +56,7 @@ button{cursor:pointer}
 .top .wrap{display:grid;gap:16px}
 .top h1{font-size:clamp(32px,4.6vw,50px)}
 .top p{margin:0;color:var(--mute);max-width:62ch}
-.game.soon{opacity:.6}.games{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.game.soon{opacity:.6}.game.more{border-style:dashed}.allg{margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.allg input{width:100%;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}.gl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;max-height:260px;overflow:auto}.games{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
 .game{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:600;white-space:nowrap}
 .game[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .game small{opacity:.7;font-weight:500}
@@ -83,6 +83,7 @@ button{cursor:pointer}
   <h1>Ready-to-play game accounts, ordered in one message</h1>
   <p>Pick an account, tap Buy, and we continue on WhatsApp with the details of your order.</p>
   <div class="games" id="games" role="toolbar" aria-label="Choose a game"></div>
+  <div class="allg" id="allg" hidden><input id="gq" type="search" placeholder="Search a game…" aria-label="Search a game" autocomplete="off"><div class="gl" id="gl"></div></div>
   <div class="bar">
     <input id="q" type="search" placeholder="Search accounts…" aria-label="Search accounts">
     <input id="pMin" type="number" min="0" placeholder="Min $" aria-label="Minimum price">
@@ -215,14 +216,19 @@ function list(){const q=S.q.toLowerCase();
  const a=ALL.filter(x=>(!S.g||x.game===S.g)&&(S.min===""||x.price>=+S.min)&&(S.max===""||x.price<=+S.max)&&(!q||(x.game+" "+x.title+" "+x.bullets.join(" ")+" "+x.id).toLowerCase().includes(q)));
  if(S.sort==="lo")a.sort((x,y)=>x.price-y.price);else if(S.sort==="hi")a.sort((x,y)=>y.price-x.price);else a.sort((x,y)=>y.n-x.n);
  return a}
-const CATS=["Fortnite","Valorant","Rainbow Six Siege X","League of Legends","Grand Theft Auto 5","Apex Legends","Minecraft","Rocket League","Discord","Raid: Shadow Legends","Old School RuneScape","Genshin Impact"];
-const ALIAS={"rainbowsixsiege":"Rainbow Six Siege X","rainbowsix":"Rainbow Six Siege X","r6":"Rainbow Six Siege X","r6s":"Rainbow Six Siege X","lol":"League of Legends","gta5":"Grand Theft Auto 5","gtav":"Grand Theft Auto 5","grandtheftautov":"Grand Theft Auto 5","gtaonline":"Grand Theft Auto 5","osrs":"Old School RuneScape","oldschoolrunescape":"Old School RuneScape","runescape":"Old School RuneScape","raidshadowlegends":"Raid: Shadow Legends","genshin":"Genshin Impact"};
+const CATS=["Fortnite", "Valorant", "Rainbow Six Siege X", "League of Legends", "Grand Theft Auto 5", "Apex Legends", "Minecraft", "Rocket League", "Discord", "Raid: Shadow Legends", "Old School RuneScape", "Genshin Impact", "8 Ball Pool", "99 Nights in the Forest", "ABA", "Adopt Me", "AFK Journey", "Aion 2", "Albion Online", "All Star Tower Defense X", "Aniimo", "Anime Adventures", "Anime Dice", "Anime Expeditions", "Anime Vanguards", "Arc Raiders", "Arena Breakout", "Arena Breakout: Infinite", "ARK: Survival Ascended", "Arknights", "Arknights: Endfield", "Attack on Titan Revolution", "Azur Promilia", "Basketball: Zero", "Battlefield", "Battlenet", "Bedwars", "Bee Swarm Simulator", "BGMI", "Black Desert Online", "Blade Ball", "Bleach: Brave Souls", "Bleach: Soul Resonance", "BlockSpin", "Blood Strike", "Bloodlines", "Blox Fruits", "Brawl Stars", "Bridger: Western", "Build A Boat For Treasure", "Call of Duty", "Call of Duty Mobile", "Captain Tsubasa: Dream Team", "Car Parking Multiplayer", "Chaos Zero Nightmare", "Clash of Clans", "Clash Royale", "Clover RPG", "Combat Warriors", "Cookie Run: Kingdom", "Counter-Strike 2", "Crunchyroll", "Da Hood", "Dandy's World", "Dark and Darker", "DarkOrbit", "DayZ"];const FEAT=12;
+const ALIAS={"rainbowsixsiege": "Rainbow Six Siege X", "rainbowsix": "Rainbow Six Siege X", "r6": "Rainbow Six Siege X", "r6s": "Rainbow Six Siege X", "lol": "League of Legends", "gta5": "Grand Theft Auto 5", "gtav": "Grand Theft Auto 5", "grandtheftautov": "Grand Theft Auto 5", "gtaonline": "Grand Theft Auto 5", "osrs": "Old School RuneScape", "oldschoolrunescape": "Old School RuneScape", "runescape": "Old School RuneScape", "genshin": "Genshin Impact", "cs2": "Counter-Strike 2", "csgo": "Counter-Strike 2", "counterstrike": "Counter-Strike 2", "cod": "Call of Duty", "codm": "Call of Duty Mobile", "codmobile": "Call of Duty Mobile", "bloodstrikeaccounts": "Blood Strike", "coc": "Clash of Clans", "arkascended": "ARK: Survival Ascended", "bloxfruit": "Blox Fruits", "dandysworld": "Dandy's World"};
 const nk=g=>String(g).toLowerCase().replace(/[^a-z0-9]/g,"");
-function canon(g){const k=nk(g);const c=CATS.find(x=>nk(x)===k);if(c)return c;if(ALIAS[k])return ALIAS[k];const h=CATS.find(x=>k.length>3&&(nk(x).startsWith(k)||k.startsWith(nk(x))));return h||g}
+function canon(g){const k=nk(g);return CATS.find(x=>nk(x)===k)||ALIAS[k]||g}
 function tabs(){const c={};ALL.forEach(x=>c[x.game]=(c[x.game]||0)+1);
- const extra=Object.keys(c).filter(g=>!CATS.includes(g)).sort((a,b)=>c[b]-c[a]);
- const gs=CATS.concat(extra);
- $("#games").innerHTML=[`<button class="game" data-g="" aria-pressed="${S.g===""}">All <small>${ALL.length}</small></button>`].concat(gs.map(g=>`<button class="game${c[g]?"":" soon"}" data-g="${esc(g)}" aria-pressed="${S.g===g}">${esc(g)} <small>${c[g]||0}</small></button>`)).join("")}
+ const extra=Object.keys(c).filter(g=>!CATS.includes(g));const all=CATS.concat(extra);
+ const stock=all.filter(g=>c[g]).sort((a,b)=>c[b]-c[a]);
+ let show=stock.concat(CATS.slice(0,FEAT).filter(g=>!c[g]));
+ if(S.g&&!show.includes(S.g))show.push(S.g);
+ const btn=g=>`<button class="game${c[g]?"":" soon"}" data-g="${esc(g)}" aria-pressed="${S.g===g}">${esc(g)} <small>${c[g]||0}</small></button>`;
+ $("#games").innerHTML=`<button class="game" data-g="" aria-pressed="${S.g===""}">All <small>${ALL.length}</small></button><button class="game more" data-all="1" aria-expanded="${!$("#allg").hidden}">All games <small>${all.length}</small> ▾</button>`+show.map(btn).join("");
+ const q=nk($("#gq").value||"");
+ $("#gl").innerHTML=all.filter(g=>!q||nk(g).includes(q)).map(btn).join("")||`<p class="note">No game found. Ask us on WhatsApp.</p>`}
 function card(a){return `<article class="ac"><div class="ach">${badge(a.game,52)}<div><h3>${esc(a.title)}</h3><div class="meta">${esc(a.game)} · #${esc(a.id)}</div></div></div>
  <ul class="bl">${a.bullets.slice(0,4).map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
  <div class="foot"><span class="price">${money(a.price)}</span><span style="display:flex;gap:6px"><button class="btn" data-v="${esc(a.id)}">Details</button><button class="btn" data-a="${esc(a.id)}" aria-label="Add to cart">+ Cart</button><a class="btn buy" href="${wa(buyMsg(a))}" target="_blank" rel="noopener">Buy</a></span></div></article>`}
@@ -246,7 +252,9 @@ function view(id){const a=ALL.find(x=>x.id===id);if(!a)return;
  <div class="foot"><span class="price">${money(a.price)}</span><span style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" id="mAdd">Add to cart</button><a class="btn buy" href="${wa(buyMsg(a))}" target="_blank" rel="noopener">Buy on WhatsApp</a></span></div>`;
  $("#modal").classList.add("on");$("#ov").classList.add("on");$("#mx").onclick=closeAll;$("#mAdd").onclick=()=>add(id)}
 
-$("#games").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;S.g=b.dataset.g;S.shown=24;tabs();render()});
+function pick(e){const m=e.target.closest("[data-all]");if(m){$("#allg").hidden=!$("#allg").hidden;tabs();if(!$("#allg").hidden)$("#gq").focus();return}
+ const b=e.target.closest("[data-g]");if(!b)return;S.g=b.dataset.g;S.shown=24;if(b.closest("#gl"))$("#allg").hidden=true;tabs();render()}
+$("#games").addEventListener("click",pick);$("#gl").addEventListener("click",pick);$("#gq").oninput=()=>tabs();
 $("#q").oninput=e=>{S.q=e.target.value.trim();S.shown=24;render()};
 $("#pMin").oninput=e=>{S.min=e.target.value;S.shown=24;render()};$("#pMax").oninput=e=>{S.max=e.target.value;S.shown=24;render()};
 $("#sort").onchange=e=>{S.sort=e.target.value;render()};
