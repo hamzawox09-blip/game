@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-10 01:04",
+ "updated": "2026-12-10 01:06",
  "accounts": [
+  {
+   "id": "1040",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Level +20 + Skins",
+   "bullets": [
+    "Device: PC",
+    "Game Purchased: No",
+    "Operators: Other",
+    "Previous Rank: Other",
+    "Ranked Unlocked: No",
+    "Level +20 + Skins"
+   ],
+   "price": 7.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1039",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Level +20 + Skins",
+   "bullets": [
+    "Device: PC",
+    "Game Purchased: No",
+    "Operators: Other",
+    "Previous Rank: Other",
+    "Ranked Unlocked: No",
+    "Level +20 + Skins"
+   ],
+   "price": 7.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1038",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Level +20 + Skins",
+   "bullets": [
+    "Device: Xbox",
+    "Game Purchased: No",
+    "Operators: Other",
+    "Previous Rank: Other",
+    "Ranked Unlocked: No",
+    "Level +20 + Skins"
+   ],
+   "price": 7.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1037",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Uplay | Level +20 + Skins",
+   "bullets": [
+    "Device: PC",
+    "Ranked Unlocked: No",
+    "Operators: Other",
+    "Renown: Other",
+    "Current Rank: Other",
+    "Uplay"
+   ],
+   "price": 6.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1036",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | 26Ops",
+   "bullets": [
+    "Device: PC",
+    "Ranked Unlocked: No",
+    "Current Rank: Other",
+    "Black Ice Skins: 0",
+    "Game Purchased: No",
+    "26Ops"
+   ],
+   "price": 18.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1035",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Ranked Ready",
+   "bullets": [
+    "Device: Xbox",
+    "Operators: 15-19",
+    "Previous Rank: Unranked",
+    "Renown: 75K-99K",
+    "Ranked Unlocked: Yes",
+    "Ranked Ready"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1034",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Level 30-50",
+   "bullets": [
+    "Device: Xbox",
+    "Operators: 15-19",
+    "Previous Rank: Unranked",
+    "Renown: 75K-99K",
+    "Black Ice Skins: 0",
+    "Level 30-50"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1033",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Ranked Ready",
+   "bullets": [
+    "Device: PC",
+    "Operators: 15-19",
+    "Previous Rank: Unranked",
+    "Renown: 50K-74K",
+    "Game Purchased: No",
+    "Ranked Ready"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1032",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | Level 20",
+   "bullets": [
+    "Device: PlayStation",
+    "Game Purchased: No",
+    "Previous Rank: Other",
+    "Operators: 0-9",
+    "Renown: 20K-49K",
+    "Level 20"
+   ],
+   "price": 8.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1031",
+   "game": "Rainbow Six Siege X",
+   "title": "Rainbow Six Siege X | [STEAM] Tom Clancys Rainbow Six Siege | Standard Edition",
+   "bullets": [
+    "Device: PC",
+    "Renown: Other",
+    "Ranked Unlocked: No",
+    "Operators: Other",
+    "Game Purchased: Yes",
+    "[STEAM] Tom Clancys Rainbow Six Siege"
+   ],
+   "price": 15.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1030",
    "game": "Fortnite",
