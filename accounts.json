@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-10 10:26",
+ "updated": "2026-12-10 10:27",
  "accounts": [
+  {
+   "id": "1240",
+   "game": "Apex Legends",
+   "title": "Apex Legends | EA Level 20+ | Smurf | Full Access",
+   "bullets": [
+    "Device: PC",
+    "Exotic Shards: Other",
+    "Heirloom: Other",
+    "Legendary Skins: Other",
+    "Level: 20-49",
+    "EA Level 20+"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1239",
+   "game": "Apex Legends",
+   "title": "Apex Legends | EA Play Level 18",
+   "bullets": [
+    "Device: PlayStation",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 1-19",
+    "EA Play Level 18"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1238",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [EA + Steam] | Level 200-300 | Ranked Ready",
+   "bullets": [
+    "Device: PC",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 100-299",
+    "[EA + Steam]"
+   ],
+   "price": 52.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1237",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [ea + Psn] | Level 200-300 | Ranked Ready",
+   "bullets": [
+    "Device: PlayStation",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 100-299",
+    "Exotic Shards: 0-19",
+    "[ea + Psn]"
+   ],
+   "price": 44.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1236",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [EA + Xbox] | Level 200-300 | Ranked Ready",
+   "bullets": [
+    "Device: Xbox",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 100-299",
+    "Exotic Shards: 0-19",
+    "[EA + Xbox]"
+   ],
+   "price": 44.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1235",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [EA + Steam] | Level 100-199 | Ranked Ready",
+   "bullets": [
+    "Device: PC",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 100-299",
+    "[EA + Steam]"
+   ],
+   "price": 26.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1234",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [EA + Xbox] | Level 100-199 | Ranked Ready",
+   "bullets": [
+    "Device: Xbox",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 100-299",
+    "[EA + Xbox]"
+   ],
+   "price": 24.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1233",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [ea + Psn] | Level 100-199 | Ranked Ready",
+   "bullets": [
+    "Device: PlayStation",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 100-299",
+    "[ea + Psn]"
+   ],
+   "price": 24.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1232",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [EA + Steam] | Level 50-99 | Ranked Ready",
+   "bullets": [
+    "Device: PC",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 50-99",
+    "[EA + Steam]"
+   ],
+   "price": 20.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1231",
+   "game": "Apex Legends",
+   "title": "Apex Legends | [ea + Psn] | Level 50-99 | Ranked Ready",
+   "bullets": [
+    "Device: PlayStation",
+    "Exotic Shards: 0-19",
+    "Heirloom: 0-3",
+    "Legendary Skins: 0-19",
+    "Level: 50-99",
+    "[ea + Psn]"
+   ],
+   "price": 18.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1230",
    "game": "Anime Vanguards",
