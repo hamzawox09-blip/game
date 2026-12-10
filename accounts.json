@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-10 01:19",
+ "updated": "2026-12-10 01:20",
  "accounts": [
+  {
+   "id": "1100",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Revenant | 60 Range 50 HP 1 Pray 40 Def | Legacy",
+   "bullets": [
+    "Account Build: Other",
+    "Combat Level: 47-57",
+    "Pets: 0",
+    "Quest Points: 0-99",
+    "Total Level: 32-499",
+    "Revenant"
+   ],
+   "price": 30.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1099",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Legacy",
+   "bullets": [
+    "Account Build: Other",
+    "Combat Level: Other",
+    "Pets: 0",
+    "Quest Points: Other",
+    "Total Level: 32-499",
+    "Legacy"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1098",
+   "game": "Old School RuneScape",
+   "title": "OSRS | 200TTl -400TTl | Melee 40 -50 | Legacy Unregistered",
+   "bullets": [
+    "Account Build: Other",
+    "Combat Level: Other",
+    "Pets: Other",
+    "Quest Points: Other",
+    "Total Level: 32-499",
+    "200TTl -400TTl"
+   ],
+   "price": 19.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1097",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Jagex Launcher | Tutorial Island Completed | Unregistered Email",
+   "bullets": [
+    "Account Build: Tutorial Completed",
+    "Combat Level: Other",
+    "Pets: Other",
+    "Quest Points: Other",
+    "Total Level: 32-499",
+    "Jagex Launcher"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1096",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Osrs Account | 80 Million Gold",
+   "bullets": [
+    "Account Build: Main",
+    "Type: Regular",
+    "Combat Level: 3-13",
+    "Login Method: Jagex Launcher",
+    "Pets: 0",
+    "Osrs Account"
+   ],
+   "price": 74.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1095",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Fully Quested Starter Pure with Low Pray | Ancients & Mith Gloves",
+   "bullets": [
+    "Account Build: Pure",
+    "Type: Regular",
+    "Combat Level: 36-46",
+    "Pets: 0",
+    "Quest Points: 0-99",
+    "Fully Quested Starter Pure with Low Pray"
+   ],
+   "price": 79.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1094",
+   "game": "Old School RuneScape",
+   "title": "OSRS | 60 atk + str + def",
+   "bullets": [
+    "Account Build: Main",
+    "Combat Level: 58-68",
+    "Pets: Other",
+    "Quest Points: 0-99",
+    "Total Level: 32-499",
+    "60 atk + str + def"
+   ],
+   "price": 17.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1093",
+   "game": "Old School RuneScape",
+   "title": "OSRS | 60 atk + str + def",
+   "bullets": [
+    "Account Build: Main",
+    "Combat Level: 58-68",
+    "Pets: Other",
+    "Quest Points: 0-99",
+    "Total Level: 32-499",
+    "60 atk + str + def"
+   ],
+   "price": 16.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1092",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Main | Ttl: 373 | 70 att",
+   "bullets": [
+    "Account Build: Main",
+    "Type: Regular",
+    "Combat Level: 80-90",
+    "Login Method: Other",
+    "Pets: 0",
+    "Main"
+   ],
+   "price": 78.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1091",
+   "game": "Old School RuneScape",
+   "title": "OSRS | Pure | 1 def | Ttl: 129",
+   "bullets": [
+    "Account Build: Pure",
+    "Type: Regular",
+    "Combat Level: 25-35",
+    "Login Method: Other",
+    "Pets: 0",
+    "Pure"
+   ],
+   "price": 26.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1090",
    "game": "Raid: Shadow Legends",
