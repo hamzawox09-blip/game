@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-10 01:21",
+ "updated": "2026-12-10 01:22",
  "accounts": [
+  {
+   "id": "1120",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Ranger Class | 100+ Days Survived",
+   "bullets": [
+    "Ranger Class",
+    "100+ Days Survived"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1119",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Murderer Class | 100+ Days Survived",
+   "bullets": [
+    "Murderer Class",
+    "100+ Days Survived"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1118",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 800 Gems | 100+ Days",
+   "bullets": [
+    "800 Gems",
+    "100+ Days"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1117",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Chef Class | 299 Gems",
+   "bullets": [
+    "Chef Class",
+    "299 Gems"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1116",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 600+ Gems | 50+ Days",
+   "bullets": [
+    "600+ Gems",
+    "50+ Days"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1115",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 500–999 Gems",
+   "bullets": [
+    "500–999 Gems"
+   ],
+   "price": 9.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1114",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Chef Class | 100+ Days Survived",
+   "bullets": [
+    "Chef Class",
+    "100+ Days Survived"
+   ],
+   "price": 7.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1113",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 300 Days | 100 Gems",
+   "bullets": [
+    "300 Days",
+    "100 Gems"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1112",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 120–200 Gems | 400–500 Days",
+   "bullets": [
+    "120–200 Gems",
+    "400–500 Days"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1111",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 80–120 Gems | 140–200 Days",
+   "bullets": [
+    "80–120 Gems",
+    "140–200 Days"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1110",
    "game": "Genshin Impact",
