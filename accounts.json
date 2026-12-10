@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-10 10:22",
+ "updated": "2026-12-10 10:24",
  "accounts": [
+  {
+   "id": "1210",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Premium Deal | Fresh Account",
+   "bullets": [
+    "Premium Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1209",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Don't Miss out | Full Access",
+   "bullets": [
+    "Don't Miss out",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1208",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Exclusive Account Deal | Fresh Account",
+   "bullets": [
+    "Exclusive Account Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1207",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Super hot Offer | Full Access",
+   "bullets": [
+    "Super hot Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1206",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Check This out | Fresh Account | Full Access",
+   "bullets": [
+    "Check This out",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1205",
+   "game": "Anime Dice",
+   "title": "Anime Dice | High Demand | Fresh Account",
+   "bullets": [
+    "High Demand",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1204",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Hot Deal Alert | Fresh Account | Full Access",
+   "bullets": [
+    "Hot Deal Alert",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1203",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1202",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Ultra Luck + Luck | VIP | 200 Lucky Spins",
+   "bullets": [
+    "Ultra Luck + Luck",
+    "VIP",
+    "200 Lucky Spins"
+   ],
+   "price": 30.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1201",
+   "game": "Anime Dice",
+   "title": "Anime Dice | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1200",
    "game": "Anime Adventures",
