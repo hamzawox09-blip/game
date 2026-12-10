@@ -1,0 +1,8 @@
+{
+ "rewrites": [
+  {
+   "source": "/:slug-accounts-for-sale",
+   "destination": "/index.html"
+  }
+ ]
+}
