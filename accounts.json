@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-10 01:25",
+ "updated": "2026-12-10 01:28",
  "accounts": [
+  {
+   "id": "1150",
+   "game": "Aion 2",
+   "title": "Aion 2 | Taiwan | Steam Account | Ludra Server",
+   "bullets": [
+    "Server: (TW) Ludra",
+    "Level: -1",
+    "Class: Templar",
+    "In stock: 9 pcs.",
+    "Taiwan",
+    "Steam Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1149",
+   "game": "Aion 2",
+   "title": "Aion 2 | Taiwan | Steam Account | Siel",
+   "bullets": [
+    "Server: (TW) Siel",
+    "Level: -1",
+    "Class: Templar",
+    "In stock: 2 pcs.",
+    "Taiwan",
+    "Steam Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1148",
+   "game": "Aion 2",
+   "title": "Aion 2 | New Account | Steam | Usa",
+   "bullets": [
+    "Region: Europe",
+    "Faction: Asmodian",
+    "New Account",
+    "Steam",
+    "Usa",
+    "With Mail"
+   ],
+   "price": 6.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1147",
+   "game": "Aion 2",
+   "title": "Aion 2 | Grab Your Account now | Full Access",
+   "bullets": [
+    "Region: Taiwan",
+    "Faction: Elyos",
+    "Grab Your Account now",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1146",
+   "game": "Aion 2",
+   "title": "Aion 2 | Trending now | Fresh Account | Full Access",
+   "bullets": [
+    "Region: NA West",
+    "Faction: Elyos",
+    "Trending now",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1145",
+   "game": "Aion 2",
+   "title": "Aion 2 | AION 2 KR Server | Korean Real-Name Verified NC Account | 10+ Year",
+   "bullets": [
+    "Region: South Korea",
+    "Faction: Asmodian",
+    "AION 2 KR Server",
+    "Korean Real-Name Verified NC Account",
+    "10+ Year Veteran"
+   ],
+   "price": 45.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1144",
+   "game": "Aion 2",
+   "title": "Aion 2 | Taiwan | Steam Account | Nania",
+   "bullets": [
+    "Server: (TW) Nania",
+    "Level: -1",
+    "Class: Templar",
+    "In stock: 2 pcs.",
+    "Taiwan",
+    "Steam Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1143",
+   "game": "Aion 2",
+   "title": "Aion 2 | Available | 30 days rental | Online",
+   "bullets": [
+    "Server: (EU) Agnita",
+    "Level: 1",
+    "Class: Templar",
+    "Available",
+    "30 days rental",
+    "Online"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1142",
+   "game": "Aion 2",
+   "title": "Aion 2 | LVL 16 | Steam Account With Game | 6 Pets",
+   "bullets": [
+    "Server: (EU) Tahavatha",
+    "In stock: 1 pcs.",
+    "LVL 16",
+    "Steam Account With Game",
+    "6 Pets",
+    "324000 Coins"
+   ],
+   "price": 14.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1141",
+   "game": "Aion 2",
+   "title": "Aion 2 | Ready STEAM account USA | Aion 2 Steam | GLOBAL Version",
+   "bullets": [
+    "Server: (EU) Kromede",
+    "In stock: 7 pcs.",
+    "Ready STEAM account USA",
+    "Aion 2 Steam",
+    "GLOBAL Version"
+   ],
+   "price": 10.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1140",
    "game": "AFK Journey",
