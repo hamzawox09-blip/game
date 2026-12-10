@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-10 01:17",
+ "updated": "2026-12-10 01:19",
  "accounts": [
+  {
+   "id": "1090",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Afidus + Michinaki + Varkos + Knot + Dorothy",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 24",
+    "Epic champions: 61",
+    "Account level: 35",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 43.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1089",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Fjorad + Cheshire cat + Fabian + Ukko +",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 24",
+    "Epic champions: 47",
+    "Account level: 27",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 41.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1088",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Gizmak + Lady Kimi + Blizar + Ninja +",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 17",
+    "Epic champions: 80",
+    "Account level: 42",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 38.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1087",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Ashnar + Jack 5* + Aria + Ninja + Xenomorph",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 23",
+    "Epic champions: 60",
+    "Account level: 47",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 38.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1086",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Garol + Trunda + Nokt + Rotos + Ninja +",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 17",
+    "Epic champions: 40",
+    "Account level: 22",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 36.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1085",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Androc + Brogni + Modo + Lanakis + Ninja +",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 17",
+    "Epic champions: 48",
+    "Account level: 23",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 36.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1084",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Semi Start | Nell + Bend + Dorothy + Ninja 3* + Aniri +",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 18",
+    "Epic champions: 60",
+    "Account level: 53",
+    "In stock: 1 pcs.",
+    "Semi Start"
+   ],
+   "price": 36.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1083",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Top Start | Frolni + Kilian + Richtoff + Xenomorph +",
+   "bullets": [
+    "Mythical champions: 1",
+    "Legendary champions: 13",
+    "Epic champions: 32",
+    "Account level: 21",
+    "In stock: 1 pcs.",
+    "Top Start"
+   ],
+   "price": 24.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1082",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Start With Shards | Shards | 14 leg + Xenomorph +",
+   "bullets": [
+    "Legendary champions: 14",
+    "Account level: 8",
+    "In stock: 2 pcs.",
+    "Start With Shards",
+    "Shards",
+    "14 leg + Xenomorph + Wallarin"
+   ],
+   "price": 21.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1081",
+   "game": "Raid: Shadow Legends",
+   "title": "Raid: Shadow Legends | Start 4500 Rubies | Shards | 13 leg + Dorothy + Xenomorph",
+   "bullets": [
+    "Legendary champions: 13",
+    "Account level: 7",
+    "In stock: 3 pcs.",
+    "Start 4500 Rubies",
+    "Shards",
+    "13 leg + Dorothy + Xenomorph"
+   ],
+   "price": 19.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1080",
    "game": "Rocket League",
