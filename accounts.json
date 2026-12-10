@@ -2,6 +2,156 @@
  "updated": "2026-12-10 01:17",
  "accounts": [
   {
+   "id": "1080",
+   "game": "Rocket League",
+   "title": "Rocket League | S10 Champion (OLD Account) (+Rewards)",
+   "bullets": [
+    "Device: PlayStation",
+    "Credits: 0-299",
+    "Current Rank: Champion",
+    "Level: 10-49",
+    "Tags/Titles: Other",
+    "S10 Champion (OLD Account) (+Rewards)"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1079",
+   "game": "Rocket League",
+   "title": "Rocket League | 2v2 Diamond",
+   "bullets": [
+    "Device: PlayStation",
+    "Credits: 0-299",
+    "Level: 0-9",
+    "Current Rank: Diamond",
+    "Tags/Titles: Other",
+    "2v2 Diamond"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1078",
+   "game": "Rocket League",
+   "title": "Rocket League | 2v2 Gold",
+   "bullets": [
+    "Device: Xbox",
+    "Current Rank: Gold",
+    "Credits: 0-299",
+    "Tags/Titles: Other",
+    "Level: 10-49",
+    "2v2 Gold"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1077",
+   "game": "Rocket League",
+   "title": "Rocket League | 2v2 Silver",
+   "bullets": [
+    "Device: PlayStation",
+    "Level: Other",
+    "Current Rank: Silver",
+    "Tags/Titles: Other",
+    "Credits: 0-299",
+    "2v2 Silver"
+   ],
+   "price": 4.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1076",
+   "game": "Rocket League",
+   "title": "Rocket League | 2v2 Bronze",
+   "bullets": [
+    "Device: Xbox",
+    "Credits: 0-299",
+    "Level: Other",
+    "Current Rank: Bronze",
+    "Tags/Titles: Other",
+    "2v2 Bronze"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1075",
+   "game": "Rocket League",
+   "title": "Rocket League | Ranked Ready",
+   "bullets": [
+    "Device: Xbox",
+    "Current Rank: Unranked",
+    "Tags/Titles: Other",
+    "Level: 10-49",
+    "Credits: 0-299",
+    "Ranked Ready"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1074",
+   "game": "Rocket League",
+   "title": "Rocket League | Ranked Ready",
+   "bullets": [
+    "Device: PlayStation",
+    "Tags/Titles: Other",
+    "Current Rank: Unranked",
+    "Level: 10-49",
+    "Credits: 0-299",
+    "Ranked Ready"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1073",
+   "game": "Rocket League",
+   "title": "Rocket League | Ranked Ready",
+   "bullets": [
+    "Device: PC",
+    "Level: 10-49",
+    "Credits: 0-299",
+    "Tags/Titles: Other",
+    "Current Rank: Unranked",
+    "Ranked Ready"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1072",
+   "game": "Rocket League",
+   "title": "Rocket League | Silver",
+   "bullets": [
+    "Device: Xbox",
+    "Credits: 0-299",
+    "Tags/Titles: Other",
+    "Current Rank: Silver",
+    "Level: Other",
+    "Silver"
+   ],
+   "price": 12.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1071",
+   "game": "Rocket League",
+   "title": "Rocket League | Rfr",
+   "bullets": [
+    "Device: PlayStation",
+    "Tags/Titles: Other",
+    "Current Rank: Unranked",
+    "Credits: 0-299",
+    "Level: 10-49",
+    "Rfr"
+   ],
+   "price": 4.99,
+   "added": "2026-12-10"
+  },
+  {
    "id": "1070",
    "game": "DonutSMP",
    "title": "DonutSMP | DonutSMP Ready | Minecraft Java & Bedrock | Game Purchased",
