@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-09 15:58",
+ "updated": "2026-12-10 01:04",
  "accounts": [
+  {
+   "id": "1030",
+   "game": "Fortnite",
+   "title": "Fortnite | [PC/SWITCH/MOBILE] 41 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: Android",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 50-99",
+    "[PC/SWITCH/MOBILE] 41 skins"
+   ],
+   "price": 65.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1029",
+   "game": "Fortnite",
+   "title": "Fortnite | [PSN/XBOX/PC] 7 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: Xbox",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 50-99",
+    "[PSN/XBOX/PC] 7 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1028",
+   "game": "Fortnite",
+   "title": "Fortnite | [PC/SWITCH/MOBILE] 22 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: Android",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 50-99",
+    "[PC/SWITCH/MOBILE] 22 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1027",
+   "game": "Fortnite",
+   "title": "Fortnite | [PC/SWITCH/MOBILE] 23 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: iOS",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 1-49",
+    "[PC/SWITCH/MOBILE] 23 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1026",
+   "game": "Fortnite",
+   "title": "Fortnite | [XBOX/PC] 22 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: Xbox",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 1-49",
+    "[XBOX/PC] 22 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1025",
+   "game": "Fortnite",
+   "title": "Fortnite | [PC/SWITCH/MOBILE] 8 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: iOS",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 50-99",
+    "[PC/SWITCH/MOBILE] 8 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1024",
+   "game": "Fortnite",
+   "title": "Fortnite | [XBOX/PC] 11 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: Xbox",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 1-49",
+    "[XBOX/PC] 11 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1023",
+   "game": "Fortnite",
+   "title": "Fortnite | [PSN/PC] 14 skins | Renegade Raider | Full Access",
+   "bullets": [
+    "Device: PlayStation",
+    "Account Type: Stacked",
+    "Emotes: 1-49",
+    "Outfits/Skins: 1-49",
+    "Pickaxes: 50-99",
+    "[PSN/PC] 14 skins"
+   ],
+   "price": 59.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1022",
+   "game": "Fortnite",
+   "title": "Fortnite | 75 Skins",
+   "bullets": [
+    "Device: Switch",
+    "Account Type: Stacked",
+    "Emotes: Other",
+    "Outfits/Skins: 50-99",
+    "Pickaxes: Other",
+    "75 Skins"
+   ],
+   "price": 40.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1021",
+   "game": "Fortnite",
+   "title": "Fortnite | 50 Skins",
+   "bullets": [
+    "Device: Switch",
+    "Emotes: Other",
+    "Outfits/Skins: 50-99",
+    "Pickaxes: Other",
+    "V-Bucks: Other",
+    "50 Skins"
+   ],
+   "price": 29.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1020",
    "game": "Valorant",
