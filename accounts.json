@@ -1,6 +1,133 @@
 {
- "updated": "2026-12-10 17:02",
+ "updated": "2026-12-10 17:07",
  "accounts": [
+  {
+   "id": "1310",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Your Adventure Starts Here | Fresh Account",
+   "bullets": [
+    "Region: South Korea",
+    "Your Adventure Starts Here",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1309",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Top Deal Alert | Fresh Account",
+   "bullets": [
+    "Region: Japan",
+    "Top Deal Alert",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1308",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Tushan Xiaoyu | Starter Account | Discount Banner Untouch",
+   "bullets": [
+    "Platform: All Platform",
+    "Tushan Xiaoyu",
+    "Starter Account",
+    "Discount Banner Untouch",
+    "Darr"
+   ],
+   "price": 29.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1307",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Tushan Xiaoyu | Starter Account | Discount Banner Untouch",
+   "bullets": [
+    "Platform: All Platform",
+    "Tushan Xiaoyu",
+    "Starter Account",
+    "Discount Banner Untouch",
+    "Leon"
+   ],
+   "price": 29.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1306",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Faridah | Starter Account | Discount Banner Untouch",
+   "bullets": [
+    "Platform: All Platform",
+    "Faridah",
+    "Starter Account",
+    "Discount Banner Untouch",
+    "Sara"
+   ],
+   "price": 11.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1305",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Metsa Starter Account | Discount Banner Untouch | Hasa",
+   "bullets": [
+    "Platform: All Platform",
+    "Metsa Starter Account",
+    "Discount Banner Untouch",
+    "Hasa"
+   ],
+   "price": 11.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1304",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Hot Selling Account | Fresh Account | Full Access",
+   "bullets": [
+    "Region: HMT",
+    "Hot Selling Account",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1303",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Premium Account Deal",
+   "bullets": [
+    "Region: HMT",
+    "Premium Account Deal"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1302",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | Exclusive Offer | Full Access",
+   "bullets": [
+    "Region: China",
+    "Exclusive Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1301",
+   "game": "Azur Promilia",
+   "title": "Azur Promilia | High Demand | Fresh Account",
+   "bullets": [
+    "Region: Japan",
+    "High Demand",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1300",
    "game": "Attack on Titan Revolution",
