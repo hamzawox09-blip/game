@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-10 01:38",
+ "updated": "2026-12-10 01:39",
  "accounts": [
+  {
+   "id": "1180",
+   "game": "Aniimo",
+   "title": "Aniimo | EU Server | Lvl | Prismans",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "EU Server",
+    "Lvl",
+    "Prismans",
+    "Stellaris",
+    "Glinsera"
+   ],
+   "price": 18.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1179",
+   "game": "Aniimo",
+   "title": "Aniimo | EU Server | Lvl | Prismans",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "EU Server",
+    "Lvl",
+    "Prismans",
+    "Stellaris",
+    "Prism Pact"
+   ],
+   "price": 13.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1178",
+   "game": "Aniimo",
+   "title": "Aniimo | 3 Sparkling",
+   "bullets": [
+    "3 Sparkling"
+   ],
+   "price": 7.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1177",
+   "game": "Aniimo",
+   "title": "Aniimo | Global | 3000 Glimmer | 3 Sparkling Cube",
+   "bullets": [
+    "Global",
+    "3000 Glimmer",
+    "3 Sparkling Cube",
+    "7 Aniipod Ultra",
+    "17 Tumbler"
+   ],
+   "price": 6.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1176",
+   "game": "Aniimo",
+   "title": "Aniimo | Global | 200 Glimmer | 2 Sparkling Cube",
+   "bullets": [
+    "Global",
+    "200 Glimmer",
+    "2 Sparkling Cube",
+    "Susuta Egg(Perfect Potential) + Sparkling Egg(Sparkling Mutation)",
+    "Limited Outfit",
+    "Limited Avatar Frame"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1175",
+   "game": "Aniimo",
+   "title": "Aniimo | Global | 1500 Glimmer | 1 Sparkling Cube",
+   "bullets": [
+    "Global",
+    "1500 Glimmer",
+    "1 Sparkling Cube",
+    "7 Aniipod Ultra"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1174",
+   "game": "Aniimo",
+   "title": "Aniimo | ACCOUNT Pre-registration AUTOMATIC ISSUE",
+   "bullets": [
+    "In stock: 7 pcs.",
+    "ACCOUNT Pre-registration AUTOMATIC ISSUE"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1173",
+   "game": "Aniimo",
+   "title": "Aniimo | EU 35lvl 2880 Blink 1.5 kk Credits Helion Stellaris Spaghoship",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "EU 35lvl 2880 Blink 1.5 kk Credits Helion Stellaris Spaghoship Flamehorder"
+   ],
+   "price": 8.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1172",
+   "game": "Aniimo",
+   "title": "Aniimo | EU Steam Account for Playing in Aniimo",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "EU Steam Account for Playing in Aniimo"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1171",
+   "game": "Aniimo",
+   "title": "Aniimo | New Empty Steam Account | Autoregist",
+   "bullets": [
+    "New Empty Steam Account",
+    "Autoregist"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1170",
    "game": "All Star Tower Defense X",
