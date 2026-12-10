@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-10 01:20",
+ "updated": "2026-12-10 01:21",
  "accounts": [
+  {
+   "id": "1110",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | 100000 Primogemes | 62000 Pure Gems + 40500 in Spin | 500 Pulls",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Any",
+    "Account type: Not rolled",
+    "100000 Primogemes"
+   ],
+   "price": 56.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1109",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | Auto | Genshin: Eloy+5 legendary+19 characters | HSR:9 Leg",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Lumine",
+    "Account type: Boosted",
+    "Auto"
+   ],
+   "price": 74.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1108",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | Starter account with Registration bonuses | 10k mora+10",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Any",
+    "Account type: Starter",
+    "Starter account with Registration bonuses"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1107",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | Starter account with Registration bonuses | 10k mora+10",
+   "bullets": [
+    "Server: Asia",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Any",
+    "Account type: Starter",
+    "Starter account with Registration bonuses"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1106",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | Total 107000 Primogems | 64000+ Pure Gems + 38000 in Spins",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Iter",
+    "Account type: Not rolled",
+    "Total 107000 Primogems"
+   ],
+   "price": 85.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1105",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | Total 107000 Primogems | 64000+ Pure Gems + 38000 in Spins",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Lumine",
+    "Account type: Not rolled",
+    "Total 107000 Primogems"
+   ],
+   "price": 82.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1104",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | Total 102000 Primogems | 60000+ Pure Gems + 35000 in Spins",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Lumine",
+    "Account type: Not rolled",
+    "Total 102000 Primogems"
+   ],
+   "price": 77.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1103",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | 98000 Primogemes | 63000 Pure Gems + 32000 in Spins | 600+",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Any",
+    "Account type: Not rolled",
+    "98000 Primogemes"
+   ],
+   "price": 68.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1102",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | 91000 Primogems | 61000 Pure Gems + 32000 in Spins | 650",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Any",
+    "Account type: Not rolled",
+    "91000 Primogems"
+   ],
+   "price": 65.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1101",
+   "game": "Genshin Impact",
+   "title": "Genshin Impact | 86000 Primogems | 60000 Pure Gems + 30000 in Spins | 600",
+   "bullets": [
+    "Server: Europe",
+    "Platform: Any platform",
+    "Email linking: Email linked",
+    "Main character: Any",
+    "Account type: Not rolled",
+    "86000 Primogems"
+   ],
+   "price": 60.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1100",
    "game": "Old School RuneScape",
