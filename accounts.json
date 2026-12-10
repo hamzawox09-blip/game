@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-10 01:39",
+ "updated": "2026-12-10 01:40",
  "accounts": [
+  {
+   "id": "1190",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | 138 Offsale | Fresh Anime Adventures Account",
+   "bullets": [
+    "138 Offsale",
+    "Fresh Anime Adventures Account"
+   ],
+   "price": 5.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1189",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | Account 50 LV+ | 20K Gems | 30-40 Trait Reroll",
+   "bullets": [
+    "Account 50 LV+",
+    "20K Gems",
+    "30-40 Trait Reroll"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1188",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | 19K+ Gems | 27 Trait Rerolls +115 Star Remnants",
+   "bullets": [
+    "19K+ Gems",
+    "27 Trait Rerolls +115 Star Remnants"
+   ],
+   "price": 14.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1187",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | 5 Evo Mythics | Level 57 | 35K Gold",
+   "bullets": [
+    "5 Evo Mythics",
+    "Level 57",
+    "35K Gold"
+   ],
+   "price": 29.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1186",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | VIP | 2 Gamepasses | 5 Evo Mythics",
+   "bullets": [
+    "VIP",
+    "2 Gamepasses",
+    "5 Evo Mythics",
+    "1 Trade + 1 Unevo"
+   ],
+   "price": 21.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1185",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | Level 40 | 18.5K+ Gems | 49+ Trait Rerolls",
+   "bullets": [
+    "Level 40",
+    "18.5K+ Gems",
+    "49+ Trait Rerolls"
+   ],
+   "price": 12.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1184",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | Level 40 | 18K Gems | 14K Summer Pearls",
+   "bullets": [
+    "Level 40",
+    "18K Gems",
+    "14K Summer Pearls",
+    "90 Star Remnants"
+   ],
+   "price": 8.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1183",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | Account Secret Phoenix | Level 50 | 14K+ Gems",
+   "bullets": [
+    "Account Secret Phoenix",
+    "Level 50",
+    "14K+ Gems",
+    "Clean Account No Email"
+   ],
+   "price": 29.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1182",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | Account Misty ( Muichiro ) | Level 50 | Clean Account No",
+   "bullets": [
+    "Account Misty ( Muichiro )",
+    "Level 50",
+    "Clean Account No Email"
+   ],
+   "price": 11.99,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "1181",
+   "game": "Anime Adventures",
+   "title": "Anime Adventures | Account Level 80-95 | 20k GEMS | Clean Account No Email",
+   "bullets": [
+    "Account Level 80-95",
+    "20k GEMS",
+    "Clean Account No Email"
+   ],
+   "price": 3.99,
+   "added": "2026-12-10"
+  },
   {
    "id": "1180",
    "game": "Aniimo",
