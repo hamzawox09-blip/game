@@ -1,6 +1,3997 @@
 {
- "updated": "2026-12-10 23:45",
+ "updated": "2026-12-11 00:22",
  "accounts": [
+  {
+   "id": "1645",
+   "game": "DayZ",
+   "title": "DayZ | DAYZ with 300-600 Afk HOURS | Steam Account+Full Access+",
+   "bullets": [
+    "Platform: Steam",
+    "DAYZ with 300-600 Afk HOURS",
+    "Steam Account+Full Access+"
+   ],
+   "price": 61.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1644",
+   "game": "DayZ",
+   "title": "DayZ | STEAM DayZ | Standard Edition | 0H Played",
+   "bullets": [
+    "Platform: Steam",
+    "STEAM DayZ",
+    "Standard Edition",
+    "0H Played",
+    "Can Change Data",
+    "Delivery"
+   ],
+   "price": 43.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1643",
+   "game": "DayZ",
+   "title": "DayZ | [STEAM] DAYZ+Bought LIVONIA DLC account (0 hours)+Full Access+Original",
+   "bullets": [
+    "Device: PC",
+    "[STEAM] DAYZ+Bought LIVONIA DLC account (0 hours)+Full Access+Original Email+"
+   ],
+   "price": 64.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1642",
+   "game": "DayZ",
+   "title": "DayZ | Fresh DAYZ Steam acc (0 hours)+ORIGINAL EMAIL+Full Access+",
+   "bullets": [
+    "Device: PC",
+    "Fresh DAYZ Steam acc (0 hours)+ORIGINAL EMAIL+Full Access+"
+   ],
+   "price": 58.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1641",
+   "game": "DayZ",
+   "title": "DayZ | Steam",
+   "bullets": [
+    "Device: PC",
+    "Steam"
+   ],
+   "price": 39.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1640",
+   "game": "DayZ",
+   "title": "DayZ | STEAM DayZ | Standard Edition | 0H Played",
+   "bullets": [
+    "Device: PC",
+    "STEAM DayZ",
+    "Standard Edition",
+    "0H Played",
+    "Can Change Data"
+   ],
+   "price": 45.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1639",
+   "game": "DayZ",
+   "title": "DayZ | Dayz Cool Edition | Steam acc | Data Change",
+   "bullets": [
+    "Platform: PC",
+    "Edition type: Cool Edition",
+    "Dayz Cool Edition",
+    "Steam acc",
+    "Data Change",
+    "Warranty"
+   ],
+   "price": 86.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1638",
+   "game": "DayZ",
+   "title": "DayZ | Dayz Deluxe Edition | Steam acc | Data Change",
+   "bullets": [
+    "Platform: PC",
+    "Edition type: Standard Edition",
+    "Dayz Deluxe Edition",
+    "Steam acc",
+    "Data Change",
+    "Warranty"
+   ],
+   "price": 62.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1637",
+   "game": "DayZ",
+   "title": "DayZ | Steam acc | Data Change | Warranty",
+   "bullets": [
+    "Platform: PC",
+    "Edition type: Standard Edition",
+    "Steam acc",
+    "Data Change",
+    "Warranty"
+   ],
+   "price": 48.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1636",
+   "game": "DayZ",
+   "title": "DayZ | Account with the game DayZ + native mail",
+   "bullets": [
+    "Platform: PC",
+    "Edition type: Standard Edition",
+    "In stock: 7 pcs.",
+    "Account with the game DayZ + native mail"
+   ],
+   "price": 55.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1635",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Poland 1-2-3 | 17 Level + 20 Prometheus",
+   "bullets": [
+    "Poland 1-2-3",
+    "17 Level + 20 Prometheus"
+   ],
+   "price": 35.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1634",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | America 2-3-4 | 17 Level + 20 Prometheus",
+   "bullets": [
+    "America 2-3-4",
+    "17 Level + 20 Prometheus"
+   ],
+   "price": 35.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1633",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Turkey 1/5 | 17 Level + 20 Prometheus",
+   "bullets": [
+    "Turkey 1/5",
+    "17 Level + 20 Prometheus"
+   ],
+   "price": 35.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1632",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Turkey 4/6 | 17 Level + 20 Prometheus",
+   "bullets": [
+    "Turkey 4/6",
+    "17 Level + 20 Prometheus"
+   ],
+   "price": 35.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1631",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Turkey 2-3 | 17 Level + 20 Prometheus",
+   "bullets": [
+    "Turkey 2-3",
+    "17 Level + 20 Prometheus"
+   ],
+   "price": 35.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1630",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Poland 1-2-3 | 5 Iris + 33 lf4 + 10 b03 + 3 lf-p01 + 3 sg3n-p01",
+   "bullets": [
+    "Poland 1-2-3",
+    "5 Iris + 33 lf4 + 10 b03 + 3 lf-p01 + 3 sg3n-p01",
+    "Resources"
+   ],
+   "price": 24.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1629",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Fresh Account | Full Access",
+   "bullets": [
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1628",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Fresh Account | Full Access | Start Your Galaxy Journey",
+   "bullets": [
+    "Fresh Account",
+    "Full Access",
+    "Start Your Galaxy Journey"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1627",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | High Demand Dark Orbit Account | Clean | Unused",
+   "bullets": [
+    "High Demand Dark Orbit Account",
+    "Clean",
+    "Unused",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1626",
+   "game": "DarkOrbit",
+   "title": "DarkOrbit | Hot Selling Dark Orbit Account | Fresh | Full Access",
+   "bullets": [
+    "Hot Selling Dark Orbit Account",
+    "Fresh",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1625",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Account",
+   "bullets": [
+    "Server: Main Server"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1624",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | [5000+ hours]Dark and Darker+14 games+35 paid games/Original",
+   "bullets": [
+    "Server: Main Server",
+    "[5000+ hours]Dark and Darker+14 games+35 paid games/Original email"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1623",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Steam Level 2+ | All Details Changeable",
+   "bullets": [
+    "Steam Level 2+",
+    "All Details Changeable"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1622",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Steam Level 1+ | All Details Changeable",
+   "bullets": [
+    "Steam Level 1+",
+    "All Details Changeable"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1621",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | [Steam] Dark and Darker Account | All Details Changeable",
+   "bullets": [
+    "[Steam] Dark and Darker Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1620",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | [2000+ Hours] Dark and Darker+ 14 Games+ 26 Paid",
+   "bullets": [
+    "[2000+ Hours] Dark and Darker+ 14 Games+ 26 Paid Games(Warhammer: Vermintide 2)"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1619",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Steam PC | Region Kazakhstan",
+   "bullets": [
+    "In stock: 5 pcs.",
+    "Steam PC",
+    "Region Kazakhstan"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1618",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Steam PC | Region Ukraine",
+   "bullets": [
+    "In stock: 5 pcs.",
+    "Steam PC",
+    "Region Ukraine"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1617",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Steam PC | Region USA",
+   "bullets": [
+    "In stock: 5 pcs.",
+    "Steam PC",
+    "Region USA"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1616",
+   "game": "Dark and Darker",
+   "title": "Dark and Darker | Steam PC | Region Russia",
+   "bullets": [
+    "In stock: 5 pcs.",
+    "Steam PC",
+    "Region Russia"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1615",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Limited Offer | Full Access",
+   "bullets": [
+    "Limited Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1614",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Adventure Ready | Fresh Account",
+   "bullets": [
+    "Adventure Ready",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1613",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Premium Deal",
+   "bullets": [
+    "Premium Deal"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1612",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Don't Miss out | Fresh Account",
+   "bullets": [
+    "Don't Miss out",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1611",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Exclusive Offer | Full Access",
+   "bullets": [
+    "Exclusive Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1610",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Super hot Deal | Fresh Account",
+   "bullets": [
+    "Super hot Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1609",
+   "game": "Dandy's World",
+   "title": "Dandy's World | High Demand | Fresh Account",
+   "bullets": [
+    "High Demand",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1608",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Hot Selling Account | Fresh Account | Full Access",
+   "bullets": [
+    "Hot Selling Account",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1607",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1606",
+   "game": "Dandy's World",
+   "title": "Dandy's World | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1605",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 10M CASH (10.000.000$)",
+   "bullets": [
+    "Da Hood 10M CASH (10.000.000$)"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1604",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 10.3M CASH (10.300.000$)",
+   "bullets": [
+    "Da Hood 10.3M CASH (10.300.000$)"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1603",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 9.3M CASH (9.300.000$)",
+   "bullets": [
+    "Da Hood 9.3M CASH (9.300.000$)"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1602",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 9.4M CASH (9.400.000$)",
+   "bullets": [
+    "Da Hood 9.4M CASH (9.400.000$)"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1601",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 8M CASH (8.000.000$)",
+   "bullets": [
+    "Da Hood 8M CASH (8.000.000$)"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1600",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 8M CASH (8.000.000$)",
+   "bullets": [
+    "Da Hood 8M CASH (8.000.000$)"
+   ],
+   "price": 8.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1599",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 7M CASH (7.000.000$)",
+   "bullets": [
+    "Da Hood 7M CASH (7.000.000$)"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1598",
+   "game": "Da Hood",
+   "title": "Da Hood | Da Hood 5.7M CASH (5.700.000$)",
+   "bullets": [
+    "Da Hood 5.7M CASH (5.700.000$)"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1597",
+   "game": "Da Hood",
+   "title": "Da Hood | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1596",
+   "game": "Da Hood",
+   "title": "Da Hood | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1595",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll Premium | 1 Month Active Subscription | Full Access",
+   "bullets": [
+    "Crunchyroll Premium",
+    "1 Month Active Subscription",
+    "Full Access"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1594",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll Premium | 3 Months Anime Streaming",
+   "bullets": [
+    "Crunchyroll Premium",
+    "3 Months Anime Streaming"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1593",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll Premium | 1 Month Anime Streaming",
+   "bullets": [
+    "Crunchyroll Premium",
+    "1 Month Anime Streaming"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1592",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll 30 Days Premium | Ad-Free Anime | Delivery",
+   "bullets": [
+    "Crunchyroll 30 Days Premium",
+    "Ad-Free Anime",
+    "Delivery",
+    "Active Subscription"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1591",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll 30-Day Anime Pass | Premium Streaming Experience",
+   "bullets": [
+    "Crunchyroll 30-Day Anime Pass",
+    "Premium Streaming Experience"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1590",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll Premium 1 Month | Anime Streaming | Access",
+   "bullets": [
+    "Crunchyroll Premium 1 Month",
+    "Anime Streaming",
+    "Access",
+    "Account Access"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1589",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll Premium Subscription | 1 Month Anime Experience",
+   "bullets": [
+    "Crunchyroll Premium Subscription",
+    "1 Month Anime Experience"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1588",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | CrunchyRoll 1 Year Mega Fan Full Access Complete Private Account",
+   "bullets": [
+    "CrunchyRoll 1 Year Mega Fan Full Access Complete Private Account"
+   ],
+   "price": 36.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1587",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Link CrunchyRoll Fan Premium 1 Month | 29 Days Warranty",
+   "bullets": [
+    "Link CrunchyRoll Fan Premium 1 Month",
+    "29 Days Warranty"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1586",
+   "game": "Crunchyroll",
+   "title": "Crunchyroll | Crunchyroll Premium | 1 Month | 30 Days",
+   "bullets": [
+    "In stock: 5 pcs.",
+    "Crunchyroll Premium",
+    "1 Month",
+    "30 Days",
+    "Full Warranty",
+    "Full Access"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1585",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Account",
+   "bullets": [
+    "4Cbb2C55: Ranked Accounts"
+   ],
+   "price": 86.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1584",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | CS2 Prime | Premier Ready > 10+ rank > Faceit Ready(not",
+   "bullets": [
+    "4Cbb2C55: Ranked Accounts",
+    "CS2 Prime",
+    "Premier Ready > 10+ rank > Faceit Ready(not verified) > Account fully accessed >"
+   ],
+   "price": 33.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1583",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Steam Level 1+ | All Details Changeable",
+   "bullets": [
+    "Premier Rating: Unrated",
+    "Veteran Coin: Other",
+    "ESEA Rating: Other",
+    "Medals: 0-9 Medals",
+    "Prime Status: Non Prime",
+    "Steam Level 1+"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1582",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | [Steam] CS2 Account | No Prime | All Details Changeable",
+   "bullets": [
+    "Premier Rating: Unrated",
+    "Veteran Coin: Other",
+    "ESEA Rating: Other",
+    "Medals: 0-9 Medals",
+    "Prime Status: Non Prime",
+    "[Steam] CS2 Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1581",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Account",
+   "bullets": [
+    "Premier Rating: Unrated",
+    "Veteran Coin: 10 Year",
+    "ESEA Rating: Other",
+    "Faceit Level: Other",
+    "Medals: 0-9 Medals"
+   ],
+   "price": 119.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1580",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | 5 Medals",
+   "bullets": [
+    "Premier Rating: 0-4,999",
+    "Veteran Coin: 10 Year",
+    "ESEA Rating: Other",
+    "Faceit Level: Other",
+    "Medals: 0-9 Medals",
+    "5 Medals"
+   ],
+   "price": 113.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1579",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Region | Turkey | New Account",
+   "bullets": [
+    "Inventory: Empty",
+    "PRIME: No",
+    "Type: Competitive",
+    "Dust 2: Unranked",
+    "Mirage: Unranked",
+    "Region"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1578",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Region | Ukraine | New Account",
+   "bullets": [
+    "Inventory: Empty",
+    "PRIME: No",
+    "Type: Competitive",
+    "Dust 2: Unranked",
+    "Mirage: Unranked",
+    "Region"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1577",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Region | Russia | New Account",
+   "bullets": [
+    "Inventory: Empty",
+    "PRIME: No",
+    "Region",
+    "Russia",
+    "New Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1576",
+   "game": "Counter-Strike 2",
+   "title": "Counter-Strike 2 | Region | Kazakhstan | New Account",
+   "bullets": [
+    "Inventory: Empty",
+    "PRIME: No",
+    "In stock: 5 pcs.",
+    "Region",
+    "Kazakhstan",
+    "New Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1575",
+   "game": "Cookie Run: Kingdom",
+   "title": "Cookie Run: Kingdom | Dark Cacao | 100000-110000 Crystals | 120+ Cookie Cutters",
+   "bullets": [
+    "Platform: IOS",
+    "Dark Cacao",
+    "100000-110000 Crystals",
+    "120+ Cookie Cutters",
+    "600+ Stamina",
+    "40000+ Rainbow cubes"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1574",
+   "game": "Cookie Run: Kingdom",
+   "title": "Cookie Run: Kingdom | Dark Cacao | 80000-90000 Crystals | 70+ Cookie Cutters",
+   "bullets": [
+    "Platform: IOS",
+    "Dark Cacao",
+    "80000-90000 Crystals",
+    "70+ Cookie Cutters",
+    "500+ Stamina",
+    "35000+ Rainbow cubes"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1573",
+   "game": "Cookie Run: Kingdom",
+   "title": "Cookie Run: Kingdom | Dark Cacao | CRK Starter Account | 2700+ Pulls",
+   "bullets": [
+    "Dark Cacao",
+    "CRK Starter Account",
+    "2700+ Pulls",
+    "420K Crystals",
+    "Eternal Sugar Cookie",
+    "Ancient & Legendary"
+   ],
+   "price": 37.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1572",
+   "game": "Cookie Run: Kingdom",
+   "title": "Cookie Run: Kingdom | [Hollyberry] Starter Account | 2,700+ Pulls | 411,000+",
+   "bullets": [
+    "[Hollyberry] Starter Account",
+    "2,700+ Pulls",
+    "411,000+ Crystals + Silent Salt Cookie + 1 Ancient + 1 Legendary",
+    "Full Access",
+    "Cg59926-crk38"
+   ],
+   "price": 35.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1571",
+   "game": "Cookie Run: Kingdom",
+   "title": "Cookie Run: Kingdom | CRK Account | Hollyberry | 390K+ Crystals",
+   "bullets": [
+    "CRK Account",
+    "Hollyberry",
+    "390K+ Crystals",
+    "710+ Magic Cutters",
+    "620+ Special Cutters",
+    "180K+ Rainbow Cubes"
+   ],
+   "price": 31.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1570",
+   "game": "Cookie Run: Kingdom",
+   "title": "Cookie Run: Kingdom | Crk | Pure Vanilla Server | Cg59926-crk14",
+   "bullets": [
+    "Crk",
+    "Pure Vanilla Server",
+    "Cg59926-crk14"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1569",
+   "game": "Cookie Run: Kingdom",
+   "title": "CookieRun: Kingdom | 240000-250000 Dimonds | 400-500 Cookie cutters | 7-15 Epic",
+   "bullets": [
+    "Server: Dark Cacao",
+    "In stock: 2 pcs.",
+    "240000-250000 Dimonds",
+    "400-500 Cookie cutters",
+    "7-15 Epic cookies",
+    "4000+ stamina"
+   ],
+   "price": 8.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1568",
+   "game": "Cookie Run: Kingdom",
+   "title": "CookieRun: Kingdom | 230000-250000 Dimonds | 400-500 Cookie cutters | 7-15+",
+   "bullets": [
+    "Server: Dark Cacao",
+    "In stock: 3 pcs.",
+    "230000-250000 Dimonds",
+    "400-500 Cookie cutters",
+    "7-15+ Epic cookies",
+    "3000+ stamina"
+   ],
+   "price": 8.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1567",
+   "game": "Cookie Run: Kingdom",
+   "title": "CookieRun: Kingdom | 170000-180000 Dimonds | 250-350 Cookie cutters | 6+ Epic",
+   "bullets": [
+    "Server: Dark Cacao",
+    "In stock: 3 pcs.",
+    "170000-180000 Dimonds",
+    "250-350 Cookie cutters",
+    "6+ Epic cookies",
+    "2-5 epic cookies"
+   ],
+   "price": 4.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1566",
+   "game": "Cookie Run: Kingdom",
+   "title": "CookieRun: Kingdom | 160000-170000+ Dimonds | 250-350 Cookie cutters | 2-5 epic",
+   "bullets": [
+    "Server: Dark Cacao",
+    "In stock: 1 pcs.",
+    "160000-170000+ Dimonds",
+    "250-350 Cookie cutters",
+    "2-5 epic cookies"
+   ],
+   "price": 4.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1565",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Hot Offer | Full Access",
+   "bullets": [
+    "Hot Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1564",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Premium Deal",
+   "bullets": [
+    "Premium Deal"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1563",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Battle Ready | Fresh Account",
+   "bullets": [
+    "Battle Ready",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1562",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Don't Miss out | Fresh Account",
+   "bullets": [
+    "Don't Miss out",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1561",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Exclusive Offer | Full Access",
+   "bullets": [
+    "Exclusive Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1560",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Super hot Deal | Fresh Account",
+   "bullets": [
+    "Super hot Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1559",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | High Demand | Fresh Account",
+   "bullets": [
+    "High Demand",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1558",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Hot Selling Account | Fresh Account | Full Access",
+   "bullets": [
+    "Hot Selling Account",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1557",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1556",
+   "game": "Combat Warriors",
+   "title": "Combat Warriors | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1555",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Limited Offer | Full Access",
+   "bullets": [
+    "Limited Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1554",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Hot Offer | Full Access",
+   "bullets": [
+    "Hot Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1553",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Premium Deal",
+   "bullets": [
+    "Premium Deal"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1552",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Exclusive Offer | Full Access",
+   "bullets": [
+    "Exclusive Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1551",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Super hot Deal | Fresh Account",
+   "bullets": [
+    "Super hot Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1550",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Check This out | Full Access",
+   "bullets": [
+    "Check This out",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1549",
+   "game": "Clover RPG",
+   "title": "Clover RPG | High Demand | Fresh Account",
+   "bullets": [
+    "High Demand",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1548",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Hot Selling Account | Fresh Account | Full Access",
+   "bullets": [
+    "Hot Selling Account",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1547",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1546",
+   "game": "Clover RPG",
+   "title": "Clover RPG | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1545",
+   "game": "Clash Royale",
+   "title": "Clash Royale | A3463) KT lvl 12 (34) | 118 Cards | 221K gold",
+   "bullets": [
+    "A3463) KT lvl 12 (34)",
+    "118 Cards",
+    "221K gold",
+    "4040 Gems",
+    "21 Legendaries",
+    "Name change available"
+   ],
+   "price": 63.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1544",
+   "game": "Clash Royale",
+   "title": "Clash Royale | Cr LVL 55 | 15 Maxed Card (lvl16) | 6 Hero & 22 Evolution",
+   "bullets": [
+    "Cr LVL 55",
+    "15 Maxed Card (lvl16)",
+    "6 Hero & 22 Evolution",
+    "107 Emote & 10 Tower Skins",
+    "Magic items#7744"
+   ],
+   "price": 82.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1543",
+   "game": "Clash Royale",
+   "title": "Clash Royale | [Clash Royale] 8,212 Trophies | 117 Cards | All Details",
+   "bullets": [
+    "[Clash Royale] 8,212 Trophies",
+    "117 Cards",
+    "All Details Changeable"
+   ],
+   "price": 18.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1542",
+   "game": "Clash Royale",
+   "title": "Clash Royale | Starter Account | All Details Changeable",
+   "bullets": [
+    "Starter Account",
+    "All Details Changeable"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1541",
+   "game": "Clash Royale",
+   "title": "Clash Royale | KT 13 Level 38",
+   "bullets": [
+    "KT 13 Level 38"
+   ],
+   "price": 26.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1540",
+   "game": "Clash Royale",
+   "title": "Clash Royale | KT 14 Level 42",
+   "bullets": [
+    "KT 14 Level 42"
+   ],
+   "price": 18.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1539",
+   "game": "Clash Royale",
+   "title": "Clash Royale | 17 evo | 6 Heroes | 13 Level 16 Cards",
+   "bullets": [
+    "Arena: 32",
+    "Level: 1676",
+    "Trophies: 14500",
+    "Cards: 123",
+    "Name change: Yes",
+    "17 evo"
+   ],
+   "price": 111.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1538",
+   "game": "Clash Royale",
+   "title": "Clash Royale | 13 Evolutions | 9 Heroes | 17 level 16 cards",
+   "bullets": [
+    "Arena: 32",
+    "Level: 1700",
+    "Trophies: 14000",
+    "Cards: 123",
+    "Name change: Yes",
+    "13 Evolutions"
+   ],
+   "price": 111.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1537",
+   "game": "Clash Royale",
+   "title": "Clash Royale | 18 evo | 10 Heroes | 8 Level 16 Cards",
+   "bullets": [
+    "Arena: 32",
+    "Level: 1730",
+    "Trophies: 14000",
+    "Cards: 123",
+    "Name change: Yes",
+    "18 evo"
+   ],
+   "price": 102.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1536",
+   "game": "Clash Royale",
+   "title": "Clash Royale | Level badge 2025 | 8 Level 16 Cards | 11 evo",
+   "bullets": [
+    "Arena: 32",
+    "Level: 1519",
+    "Trophies: 14200",
+    "Cards: 123",
+    "Name change: Yes",
+    "Level badge 2025"
+   ],
+   "price": 97.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1535",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Automatic Issue | With Mail | Strong 16 tx",
+   "bullets": [
+    "Main Village TH level: 16",
+    "Builder TH Level: 8",
+    "In stock: 1 pcs.",
+    "Automatic Issue",
+    "With Mail",
+    "Strong 16 tx"
+   ],
+   "price": 13.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1534",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Automatic Issue | With Mail | Strong 16 tx",
+   "bullets": [
+    "Main Village TH level: 16",
+    "Builder TH Level: 7",
+    "In stock: 1 pcs.",
+    "Automatic Issue",
+    "With Mail",
+    "Strong 16 tx"
+   ],
+   "price": 13.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1533",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Level 88",
+   "bullets": [
+    "Maxed Account: No",
+    "Town Hall: 10-12",
+    "Current Rank: Unranked",
+    "Gems: 500-999",
+    "Level 88"
+   ],
+   "price": 17.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1532",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | TH17NiceAcc | Lv141 NJA5953",
+   "bullets": [
+    "Current Rank: Unranked",
+    "Maxed Account: No",
+    "Town Hall: 16-17",
+    "Gems: 0-499",
+    "TH17NiceAcc",
+    "Lv141 NJA5953"
+   ],
+   "price": 76.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1531",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | TH16 5 Builders",
+   "bullets": [
+    "Maxed Account: Other",
+    "Town Hall: 16-17",
+    "Gems: Other",
+    "Current Rank: Other",
+    "TH16 5 Builders"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1530",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Acc | Lvl109 | 1546Gems NJA6890",
+   "bullets": [
+    "Current Rank: Unranked",
+    "Maxed Account: No",
+    "Town Hall: 16-17",
+    "Gems: 1k-2.49k",
+    "Acc",
+    "Lvl109"
+   ],
+   "price": 51.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1529",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Automatic Issue | With Mail | Strong 15 tx",
+   "bullets": [
+    "Main Village TH level: 15",
+    "Builder TH Level: 6",
+    "In stock: 1 pcs.",
+    "Automatic Issue",
+    "With Mail",
+    "Strong 15 tx"
+   ],
+   "price": 8.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1528",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Automatic Issue | With Mail | Strong 13 tx",
+   "bullets": [
+    "Main Village TH level: 13",
+    "Builder TH Level: 5",
+    "In stock: 1 pcs.",
+    "Automatic Issue",
+    "With Mail",
+    "Strong 13 tx"
+   ],
+   "price": 8.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1527",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Training/training completed | Mail and Supercell | Supercell",
+   "bullets": [
+    "Main Village TH level: 3",
+    "In stock: 1 pcs.",
+    "Training/training completed",
+    "Mail and Supercell",
+    "Supercell store available",
+    "TX/TH level 3"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1526",
+   "game": "Clash of Clans",
+   "title": "Clash of Clans | Training/training completed | Mail and Supercell linked",
+   "bullets": [
+    "Main Village TH level: 2",
+    "In stock: 3 pcs.",
+    "Training/training completed",
+    "Mail and Supercell linked",
+    "Supercell store available",
+    "Level 2"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1525",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | [Global] | 210+ regular tickets | 90 event tickets",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "[Global]",
+    "210+ regular tickets",
+    "90 event tickets",
+    "1 character 5 stars"
+   ],
+   "price": 37.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1524",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | [Global] | 20000 + Sereniel(1) | 165+ regular tickets",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "[Global]",
+    "20000 + Sereniel(1)",
+    "165+ regular tickets",
+    "65 event tickets",
+    "1-2 characters 5 stars"
+   ],
+   "price": 34.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1523",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | Asia | Haru | Khalipe",
+   "bullets": [
+    "Region: Asia",
+    "Asia",
+    "Haru",
+    "Khalipe"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1522",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | Global | Mei Lin | Magna",
+   "bullets": [
+    "Region: Global",
+    "Global",
+    "Mei Lin",
+    "Magna"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1521",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | 20,000 Crystals",
+   "bullets": [
+    "Region: Global",
+    "20,000 Crystals"
+   ],
+   "price": 23.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1520",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | Chaos Zero Nightmare Account | Custom Order 48",
+   "bullets": [
+    "Region: Global",
+    "Chaos Zero Nightmare Account",
+    "Custom Order 48"
+   ],
+   "price": 17.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1519",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | [Asia] | 210+ regular tickets | 90+ event tickets",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "[Asia]",
+    "210+ regular tickets",
+    "90+ event tickets",
+    "1-4 characters 5 stars"
+   ],
+   "price": 25.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1518",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | [Asia] | 170+ regular tickets | 100+ event tickets",
+   "bullets": [
+    "In stock: 2 pcs.",
+    "[Asia]",
+    "170+ regular tickets",
+    "100+ event tickets",
+    "1-4 characters 5 stars"
+   ],
+   "price": 12.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1517",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | [Global] | 165+ regular tickets | 65 event tickets",
+   "bullets": [
+    "In stock: 2 pcs.",
+    "[Global]",
+    "165+ regular tickets",
+    "65 event tickets",
+    "1-3 characters 5 stars"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1516",
+   "game": "Chaos Zero Nightmare",
+   "title": "Chaos Zero Nightmare | Global | 34,000 Diamonds | 220 Standard & 87 Event Pulls",
+   "bullets": [
+    "In stock: 2 pcs.",
+    "Global",
+    "34,000 Diamonds",
+    "220 Standard & 87 Event Pulls"
+   ],
+   "price": 37.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1515",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Car parking multiplayer 2 | 18k Coins | 50 mil",
+   "bullets": [
+    "Platform: Android",
+    "Car parking multiplayer 2",
+    "18k Coins",
+    "50 mil",
+    "10-20 Cars",
+    "KING rank"
+   ],
+   "price": 14.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1514",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Car parking multiplayer 2 | VIP | 12k Coins",
+   "bullets": [
+    "Platform: Android",
+    "Car parking multiplayer 2",
+    "VIP",
+    "12k Coins",
+    "50 mil",
+    "10-20 cars KING rank"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1513",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | [CPM2] 50 Million Money | Android + iOS + Steam (PC)",
+   "bullets": [
+    "[CPM2] 50 Million Money",
+    "Android + iOS + Steam (PC)"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1512",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Cpm2 | 20 popular cars | 12K coins",
+   "bullets": [
+    "Cpm2",
+    "20 popular cars",
+    "12K coins",
+    "50 million cash"
+   ],
+   "price": 23.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1511",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Cpm2 | 10+ Autos | 50M+ Money",
+   "bullets": [
+    "Cpm2",
+    "10+ Autos",
+    "50M+ Money",
+    "12K Coins",
+    "All Unlock"
+   ],
+   "price": 13.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1510",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | All Cars | 170+ Vinyls | 50M+ Money and 30K+Coins",
+   "bullets": [
+    "All Cars",
+    "170+ Vinyls",
+    "50M+ Money and 30K+Coins"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1509",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Premium Account | 227 Cars | 30,000 Coins",
+   "bullets": [
+    "In stock: 9 pcs.",
+    "Premium Account",
+    "227 Cars",
+    "30,000 Coins",
+    "Houses"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1508",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Premium Account | 227 Cars | 50,000,000 Currency",
+   "bullets": [
+    "In stock: 4 pcs.",
+    "Premium Account",
+    "227 Cars",
+    "50,000,000 Currency",
+    "500,000 Coins",
+    "Houses"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1507",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Mega Account | 50,000,000 + 500,000 Coins",
+   "bullets": [
+    "In stock: 4 pcs.",
+    "Mega Account",
+    "50,000,000 + 500,000 Coins",
+    "Everything Unlocked",
+    "Fully Upgraded"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1506",
+   "game": "Car Parking Multiplayer",
+   "title": "Car Parking Multiplayer | Top Account With Money | 50,000,000 cash + 30,000",
+   "bullets": [
+    "In stock: 5 pcs.",
+    "Top Account With Money",
+    "50,000,000 cash + 30,000 gold (coins)"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1505",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Most Wanted Captain Tsubasa: Dream Team Account",
+   "bullets": [
+    "Most Wanted Captain Tsubasa: Dream Team Account",
+    "Full Access",
+    "Secure"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1504",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Trending now Captain Tsubasa: Dream Team Account",
+   "bullets": [
+    "Trending now Captain Tsubasa: Dream Team Account",
+    "Clean",
+    "+ Unused"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1503",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Automatic delivery | Global",
+   "bullets": [
+    "Platform: Android",
+    "Automatic delivery",
+    "Global"
+   ],
+   "price": 14.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1502",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | [Global] 11800 DB/SR+/SSR tickets are the most",
+   "bullets": [
+    "Platform: Android",
+    "[Global] 11800 DB/SR+/SSR tickets are the most -Android and IOS universa"
+   ],
+   "price": 50.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1501",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Account",
+   "bullets": [
+    "Platform: Android"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1500",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | [Global] 10200-10500 DB/SR+/SSR tickets are the",
+   "bullets": [
+    "Platform: Android",
+    "[Global] 10200-10500 DB/SR+/SSR tickets are the most -Android and IOS universal"
+   ],
+   "price": 32.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1499",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | High Demand Captain Tsubasa: Dream Team Account",
+   "bullets": [
+    "High Demand Captain Tsubasa: Dream Team Account",
+    "Clean",
+    "Unused",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1498",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Exclusive Captain Tsubasa: Dream Team Account",
+   "bullets": [
+    "Exclusive Captain Tsubasa: Dream Team Account",
+    "Clean",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1497",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Account",
+   "bullets": [],
+   "price": 140.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1496",
+   "game": "Captain Tsubasa: Dream Team",
+   "title": "Captain Tsubasa: Dream Team | Captain Tsubasa: DT Global | 11.5K+ Dreamballs",
+   "bullets": [
+    "Captain Tsubasa: DT Global",
+    "11.5K+ Dreamballs (DB)",
+    "IOS & Android"
+   ],
+   "price": 114.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1495",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | Mythic AK117 | 8 Legendary Gun | 159 Epic Gun",
+   "bullets": [
+    "Device: Android & iOS",
+    "Game: CoD Mobile",
+    "Mythic AK117",
+    "8 Legendary Gun",
+    "159 Epic Gun",
+    "90 Skin"
+   ],
+   "price": 59.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1494",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | Mythic AK117 | 9 Legendary Gun | 155 Epic Gun",
+   "bullets": [
+    "Device: Android & iOS",
+    "Game: CoD Mobile",
+    "Mythic AK117",
+    "9 Legendary Gun",
+    "155 Epic Gun",
+    "79 Skin"
+   ],
+   "price": 59.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1493",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | 1LV~2CHARACTERS/Phantom | Null~3EPIC WEAPON~2E",
+   "bullets": [
+    "Platform: Android & IOS",
+    "Tier: Others",
+    "1LV~2CHARACTERS/Phantom",
+    "Null~3EPIC WEAPON~2E VEHICLE~2EMOTES #A1252Z"
+   ],
+   "price": 21.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1492",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | 3lv~0 characters~3epic/1l weapon~2e vehicle~0emotes",
+   "bullets": [
+    "Platform: Android & IOS",
+    "Tier: Others",
+    "3lv~0 characters~3epic/1l weapon~2e vehicle~0emotes #a1276z"
+   ],
+   "price": 21.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1491",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | 2lv~1l characters~1epic weapon~0e vehicle~2emotes #a1284z",
+   "bullets": [
+    "Platform: Android & IOS",
+    "Tier: Others",
+    "2lv~1l characters~1epic weapon~0e vehicle~2emotes #a1284z"
+   ],
+   "price": 21.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1490",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | 1LV~1CHARACTERS/Sliver~2EMOTES #A1249Z",
+   "bullets": [
+    "Platform: Android & IOS",
+    "Tier: Others",
+    "1LV~1CHARACTERS/Sliver~2EMOTES #A1249Z"
+   ],
+   "price": 21.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1489",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | Mythic AK117 | 6 Legendary Gun | 129 Epic Gun",
+   "bullets": [
+    "Device: Android & iOS",
+    "Game: CoD Mobile",
+    "Mythic AK117",
+    "6 Legendary Gun",
+    "129 Epic Gun",
+    "52 Skin"
+   ],
+   "price": 56.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1488",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | 5 Gold",
+   "bullets": [
+    "Device: Android & iOS",
+    "Game: CoD Mobile",
+    "5 Gold"
+   ],
+   "price": 38.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1487",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | Rfr",
+   "bullets": [
+    "Device: Android & iOS",
+    "Game: CoD Mobile",
+    "Rfr"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1486",
+   "game": "Call of Duty Mobile",
+   "title": "Call of Duty Mobile | Legendary: RUS-79U | Holiday Lights | Epic: Axe",
+   "bullets": [
+    "Device: Android & iOS",
+    "Game: CoD Mobile",
+    "Legendary: RUS-79U",
+    "Holiday Lights",
+    "Epic: Axe",
+    "Wicked Whisper"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1485",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Steam | 0 Hours | Call of Duty: Modern Warfare 2 (2022)",
+   "bullets": [
+    "Game: Call of Duty: Modern Warfare 2 (2022)",
+    "Platform: PC",
+    "Steam",
+    "0 Hours",
+    "Call of Duty: Modern Warfare 2 (2022)",
+    "Native Mail"
+   ],
+   "price": 72.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1484",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Steam | 0 Hours | Call of Duty: Black ops Cold war",
+   "bullets": [
+    "Game: Call of Duty: Black Ops Cold War",
+    "Platform: PC",
+    "In stock: 1 pcs.",
+    "Steam",
+    "0 Hours",
+    "Call of Duty: Black ops Cold war"
+   ],
+   "price": 70.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1483",
+   "game": "Call of Duty",
+   "title": "Call of Duty | SteamVerified",
+   "bullets": [
+    "Device: Steam",
+    "Game: Other",
+    "Blueprints: 0",
+    "Bundles: 0",
+    "Camos: 0",
+    "SteamVerified"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1482",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Warzone | Rank Ready 20 Placement Done",
+   "bullets": [
+    "Device: Steam",
+    "Game: Warzone",
+    "Blueprints: 0",
+    "Bundles: 0",
+    "Camos: 0",
+    "Warzone"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1481",
+   "game": "Call of Duty",
+   "title": "Call of Duty | 20 Placement Done",
+   "bullets": [
+    "Device: Xbox",
+    "Game: Other",
+    "Blueprints: 0",
+    "Bundles: 0",
+    "Camos: 0",
+    "20 Placement Done"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1480",
+   "game": "Call of Duty",
+   "title": "Call of Duty | 20 Placement done",
+   "bullets": [
+    "Device: PlayStation",
+    "Game: Other",
+    "Blueprints: 0",
+    "Bundles: 0",
+    "Camos: 0",
+    "20 Placement done"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1479",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Call of Duty: Modern Warfare 2 (2022) Vault Edition | 0 Hours",
+   "bullets": [
+    "Game: Call of Duty: Modern Warfare 2 (2022)",
+    "Platform: PC",
+    "In stock: 1 pcs.",
+    "Call of Duty: Modern Warfare 2 (2022) Vault Edition",
+    "0 Hours",
+    "Steam"
+   ],
+   "price": 106.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1478",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Call of Duty: Black ops iii Zombies Chronicles | 0 Hours | Steam",
+   "bullets": [
+    "Game: Call of Duty: Black Ops 3",
+    "Platform: PC",
+    "In stock: 1 pcs.",
+    "Call of Duty: Black ops iii Zombies Chronicles",
+    "0 Hours",
+    "Steam"
+   ],
+   "price": 59.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1477",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Auto-release | Call of Duty: Modern Warfare Remastered",
+   "bullets": [
+    "Game: Call of Duty: Modern Warfare Remastered",
+    "Platform: PC",
+    "Auto-release",
+    "Call of Duty: Modern Warfare Remastered",
+    "Infinite Warfare de",
+    "Online"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1476",
+   "game": "Call of Duty",
+   "title": "Call of Duty | Auto Release | Call of Duty: Infinity Warfare Digital Deluxe",
+   "bullets": [
+    "Game: Call of Duty: Infinite Warfare",
+    "Platform: PC",
+    "Auto Release",
+    "Call of Duty: Infinity Warfare Digital Deluxe Edition",
+    "Mw rem",
+    "Online"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1475",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | Exclusive Deal | Full Access",
+   "bullets": [
+    "Exclusive Deal",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1474",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1473",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 1,000,000 Gold",
+   "bullets": [
+    "1,000,000 Gold"
+   ],
+   "price": 45.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1472",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 1M Gold",
+   "bullets": [
+    "1M Gold"
+   ],
+   "price": 38.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1471",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 460K–500K Gold",
+   "bullets": [
+    "460K–500K Gold"
+   ],
+   "price": 25.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1470",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 200K Gold",
+   "bullets": [
+    "200K Gold"
+   ],
+   "price": 14.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1469",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 100K Gold",
+   "bullets": [
+    "100K Gold"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1468",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 20K Gold",
+   "bullets": [
+    "20K Gold"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1467",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | 10K Gold",
+   "bullets": [
+    "10K Gold"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1466",
+   "game": "Build A Boat For Treasure",
+   "title": "Build A Boat For Treasure | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1465",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | High Demand Bridger Western Account | Clean | Unused",
+   "bullets": [
+    "High Demand Bridger Western Account",
+    "Clean",
+    "Unused",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1464",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | Hot Selling Bridger Western Account | Fresh | Full Access",
+   "bullets": [
+    "Hot Selling Bridger Western Account",
+    "Fresh",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1463",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | 120 Days Old Fresh Account | Secure Access",
+   "bullets": [
+    "120 Days Old Fresh Account",
+    "Secure Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1462",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | 100 Days Aged Account | Ready To Play",
+   "bullets": [
+    "100 Days Aged Account",
+    "Ready To Play"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1461",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | Fresh 60 Days Old Account",
+   "bullets": [
+    "Fresh 60 Days Old Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1460",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1459",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | Metallica Stand | 20 Dogbane | 1 Arrow Shard",
+   "bullets": [
+    "Metallica Stand",
+    "20 Dogbane",
+    "1 Arrow Shard",
+    "50K Moola"
+   ],
+   "price": 149.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1458",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | 10 bridger: Western Accounts | All Details Changeable",
+   "bullets": [
+    "10 bridger: Western Accounts",
+    "All Details Changeable",
+    "Fresh Accounts"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1457",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | Bridger: Western Account | All Details Changeable | Fresh",
+   "bullets": [
+    "Bridger: Western Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1456",
+   "game": "Bridger: Western",
+   "title": "bridger: Western | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1455",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | Accounts | Gems | Coins",
+   "bullets": [
+    "Trophies: 15",
+    "Brawlers: 8",
+    "Rank: Unranked",
+    "Accounts",
+    "Gems",
+    "Coins"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1454",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | Accounts | Gems | Coins",
+   "bullets": [
+    "Trophies: 1",
+    "Brawlers: 3",
+    "Rank: Unranked",
+    "Accounts",
+    "Gems",
+    "Coins"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1453",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | 103 Brawlers",
+   "bullets": [
+    "Rank: Diamond III",
+    "Trophies: 40K-49K",
+    "Prestige: 0-24",
+    "Brawlers: 100+",
+    "Maxed Brawlers: 0-19",
+    "103 Brawlers"
+   ],
+   "price": 33.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1452",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | 100 Brawlers",
+   "bullets": [
+    "Rank: Gold III",
+    "Trophies: 20K-29K",
+    "Prestige: 0-24",
+    "Brawlers: 100+",
+    "Maxed Brawlers: 20-39",
+    "100 Brawlers"
+   ],
+   "price": 32.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1451",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | 100 Brawlers",
+   "bullets": [
+    "Rank: Diamond I",
+    "Trophies: 20K-29K",
+    "Prestige: 0-24",
+    "Brawlers: 100+",
+    "Maxed Brawlers: 20-39",
+    "100 Brawlers"
+   ],
+   "price": 32.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1450",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | 290+ Skins | 44000+ Trophy | 64 Max",
+   "bullets": [
+    "Rank: Other",
+    "Trophies: 40K-49K",
+    "Prestige: Other",
+    "Brawlers: 100+",
+    "Maxed Brawlers: 60-79",
+    "290+ Skins"
+   ],
+   "price": 110.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1449",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | Accounts | Gems | Coins",
+   "bullets": [
+    "Trophies: 1",
+    "Brawlers: 2",
+    "Rank: Unranked",
+    "Accounts",
+    "Gems",
+    "Coins"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1448",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | Gems | Full Access | Firstmail",
+   "bullets": [
+    "Trophies: 1",
+    "Brawlers: 2",
+    "Rank: Unranked",
+    "Gems",
+    "Full Access",
+    "Firstmail"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1447",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | Gems | Best for Getting Started | Full Access",
+   "bullets": [
+    "Trophies: 1",
+    "Brawlers: 2",
+    "Rank: Unranked",
+    "Gems",
+    "Best for Getting Started",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1446",
+   "game": "Brawl Stars",
+   "title": "Brawl Stars | Starter account | Access to events is open | From 325 to 380 cups",
+   "bullets": [
+    "Trophies: 325",
+    "Brawlers: 6",
+    "In stock: 3 pcs.",
+    "Starter account",
+    "Access to events is open",
+    "From 325 to 380 cups"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1445",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | [ ] Hallow Scythe + Skull Guitar | Equip: Creation | Godhuman",
+   "bullets": [
+    "Platform: All Platform",
+    "Level: 2500+",
+    "Level 2: 4 or below",
+    "Level 3: <1Mil",
+    "[ ] Hallow Scythe + Skull Guitar",
+    "Equip: Creation"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1444",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | [ ] $54M Beli | Godhuman | Awaken ICE",
+   "bullets": [
+    "Platform: All Platform",
+    "Level: 2500+",
+    "Level 2: 4 or below",
+    "Level 3: 10 Mil+",
+    "[ ] $54M Beli",
+    "Godhuman"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1443",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | 750-2800 LVL",
+   "bullets": [
+    "750-2800 LVL"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1442",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | God + 10m Bounty",
+   "bullets": [
+    "God + 10m Bounty"
+   ],
+   "price": 33.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1441",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | Blox Fruits Account | All Details Changeable | Fresh Account",
+   "bullets": [
+    "Blox Fruits Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1440",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | Shadow Fruit",
+   "bullets": [
+    "Shadow Fruit"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1439",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | Roblox Account | 13-15 Confirmed by Passport | Voice Chat",
+   "bullets": [
+    "Type: Accounts",
+    "In stock: 4 pcs.",
+    "Roblox Account",
+    "13-15 Confirmed by Passport",
+    "Voice Chat"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1438",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | 2800 LVL | Mythical Fruit | Your Mail",
+   "bullets": [
+    "Type: Accounts",
+    "In stock: 12 pcs.",
+    "2800 LVL",
+    "Mythical Fruit",
+    "Your Mail",
+    "Bonus for Review"
+   ],
+   "price": 4.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1437",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | New Year Discount | 2550 LVL | Buddha fruit in inventory",
+   "bullets": [
+    "Type: Accounts",
+    "In stock: 1 pcs.",
+    "New Year Discount",
+    "2550 LVL",
+    "Buddha fruit in inventory",
+    "No Mail"
+   ],
+   "price": 41.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1436",
+   "game": "Blox Fruits",
+   "title": "Blox Fruits | Automatic Issue | NEW Roblox ACCOUNT 200+ DAYS | No email attached",
+   "bullets": [
+    "Type: Accounts",
+    "In stock: 1 pcs.",
+    "Automatic Issue",
+    "NEW Roblox ACCOUNT 200+ DAYS",
+    "No email attached",
+    "Warranty"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1435",
+   "game": "Bloodlines",
+   "title": "Bloodlines | ROBLOX Bloodlines | Fresh Account | 5 LETTER ACC : 1g1v6",
+   "bullets": [
+    "ROBLOX Bloodlines",
+    "Fresh Account",
+    "5 LETTER ACC : 1g1v6",
+    "You Need to top up 799 robux for open the game",
+    "Trusted"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1434",
+   "game": "Bloodlines",
+   "title": "Bloodlines | ROBLOX Bloodlines | Fresh Account | 5 LETTER ACC : 3v6yw",
+   "bullets": [
+    "ROBLOX Bloodlines",
+    "Fresh Account",
+    "5 LETTER ACC : 3v6yw",
+    "You Need to top up 799 robux for open the game",
+    "Trusted"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1433",
+   "game": "Bloodlines",
+   "title": "Bloodlines | ROBLOX Bloodlines | Fresh Account | 5 LETTER ACC : x86uh",
+   "bullets": [
+    "ROBLOX Bloodlines",
+    "Fresh Account",
+    "5 LETTER ACC : x86uh",
+    "You Need to top up 799 robux for open the game",
+    "Trusted"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1432",
+   "game": "Bloodlines",
+   "title": "Bloodlines | ROBLOX Bloodlines | Fresh Account | 5 LETTER ACC : 0d9z7",
+   "bullets": [
+    "ROBLOX Bloodlines",
+    "Fresh Account",
+    "5 LETTER ACC : 0d9z7",
+    "You Need to top up 799 robux for open the game",
+    "Trusted"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1431",
+   "game": "Bloodlines",
+   "title": "Bloodlines | ROBLOX Bloodlines | Fresh Account | 5 LETTER ACC : h044l",
+   "bullets": [
+    "ROBLOX Bloodlines",
+    "Fresh Account",
+    "5 LETTER ACC : h044l",
+    "You Need to top up 799 robux for open the game",
+    "Trusted"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1430",
+   "game": "Bloodlines",
+   "title": "Bloodlines | ROBLOX Bloodlines | Fresh Account | 5 LETTER ACC : o6p11",
+   "bullets": [
+    "ROBLOX Bloodlines",
+    "Fresh Account",
+    "5 LETTER ACC : o6p11",
+    "You Need to top up 799 robux for open the game",
+    "Trusted"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1429",
+   "game": "Bloodlines",
+   "title": "Bloodlines | 130 Offsale | Bloodlines NOT Included",
+   "bullets": [
+    "130 Offsale",
+    "Bloodlines NOT Included"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1428",
+   "game": "Bloodlines",
+   "title": "Bloodlines | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1427",
+   "game": "Bloodlines",
+   "title": "Bloodlines | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1426",
+   "game": "Vampire: The Masquerade - Bloodlines 2",
+   "title": "Vampire: The Masquerade - Bloodlines 2 | Steam Account | Vampire: The",
+   "bullets": [
+    "Platform: PC",
+    "In stock: 2 pcs.",
+    "Steam Account",
+    "Vampire: The Masquerade Bloodlines 2 (2025)",
+    "0 Hours",
+    "Data Change"
+   ],
+   "price": 117.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1425",
+   "game": "BlockSpin",
+   "title": "BlockSpin | Fishing Lv.70+ | Delivery",
+   "bullets": [
+    "Fishing Lv.70+",
+    "Delivery"
+   ],
+   "price": 17.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1424",
+   "game": "BlockSpin",
+   "title": "BlockSpin | (2M Account) Fishing 70+ | Cash 2m | Delivery",
+   "bullets": [
+    "(2M Account) Fishing 70+",
+    "Cash 2m",
+    "Delivery"
+   ],
+   "price": 14.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1423",
+   "game": "BlockSpin",
+   "title": "BlockSpin | 5M+ Money",
+   "bullets": [
+    "5M+ Money"
+   ],
+   "price": 20.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1422",
+   "game": "BlockSpin",
+   "title": "BlockSpin | 138 Offsale | Fresh BlockSpin Account",
+   "bullets": [
+    "138 Offsale",
+    "Fresh BlockSpin Account"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1421",
+   "game": "BlockSpin",
+   "title": "BlockSpin | Trending now Blockspin Account | Safe | + Unused",
+   "bullets": [
+    "Trending now Blockspin Account",
+    "Safe",
+    "+ Unused"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1420",
+   "game": "BlockSpin",
+   "title": "BlockSpin | Hot Selling Blockspin Account | Fresh | Full Access",
+   "bullets": [
+    "Hot Selling Blockspin Account",
+    "Fresh",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1419",
+   "game": "BlockSpin",
+   "title": "BlockSpin | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1418",
+   "game": "BlockSpin",
+   "title": "BlockSpin | 10 BlockSpin Accounts | All Details Changeable | Fresh Accounts",
+   "bullets": [
+    "10 BlockSpin Accounts",
+    "All Details Changeable",
+    "Fresh Accounts"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1417",
+   "game": "BlockSpin",
+   "title": "BlockSpin | BlockSpin Account | All Details Changeable | Fresh Account",
+   "bullets": [
+    "BlockSpin Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1416",
+   "game": "BlockSpin",
+   "title": "BlockSpin | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1415",
+   "game": "Bleach: Soul Resonance",
+   "title": "Bleach: Soul Resonance | Super hot Deal | Fresh Account",
+   "bullets": [
+    "Super hot Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1414",
+   "game": "Bleach: Soul Resonance",
+   "title": "Bleach: Soul Resonance | Account | Full Access | Unused Profile",
+   "bullets": [
+    "Account",
+    "Full Access",
+    "Unused Profile"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1413",
+   "game": "Bleach: Soul Resonance",
+   "title": "BLEACH: Soul Resonance | Ichigo Dual Z B1+Sign | Mayuri+Sign | C**********/NA",
+   "bullets": [
+    "Platform: All Platform",
+    "Ichigo Dual Z B1+Sign",
+    "Mayuri+Sign",
+    "C**********/NA Servers",
+    "Orot"
+   ],
+   "price": 146.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1412",
+   "game": "Bleach: Soul Resonance",
+   "title": "BLEACH: Soul Resonance | Ichigo Dual Z B1 + Ikkaku | Starter Account",
+   "bullets": [
+    "Platform: All Platform",
+    "Ichigo Dual Z B1 + Ikkaku",
+    "Starter Account",
+    "C**********/America Servers",
+    "Uang"
+   ],
+   "price": 61.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1411",
+   "game": "Bleach: Soul Resonance",
+   "title": "BLEACH: Soul Resonance | Candice | C**********/NA Servers | Anab",
+   "bullets": [
+    "Platform: All Platform",
+    "Candice",
+    "C**********/NA Servers",
+    "Anab"
+   ],
+   "price": 20.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1410",
+   "game": "Bleach: Soul Resonance",
+   "title": "BLEACH: Soul Resonance | Candice | C**********/NA Servers | Bell",
+   "bullets": [
+    "Platform: All Platform",
+    "Candice",
+    "C**********/NA Servers",
+    "Bell"
+   ],
+   "price": 20.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1409",
+   "game": "Bleach: Soul Resonance",
+   "title": "Bleach: Soul Resonance | Fresh New Account | Full Access",
+   "bullets": [
+    "Fresh New Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1408",
+   "game": "Bleach: Soul Resonance",
+   "title": "Bleach: Soul Resonance | High Demand Bleach: Soul Resonance Account | Clean",
+   "bullets": [
+    "High Demand Bleach: Soul Resonance Account",
+    "Clean",
+    "Unused",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1407",
+   "game": "Bleach: Soul Resonance",
+   "title": "Bleach: Soul Resonance | Last Stock Bleach: Soul Resonance Account | Full",
+   "bullets": [
+    "Last Stock Bleach: Soul Resonance Account",
+    "Full Access",
+    "Quick Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1406",
+   "game": "Bleach: Soul Resonance",
+   "title": "Bleach: Soul Resonance | Check This out | Full Access",
+   "bullets": [
+    "Check This out",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1405",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global 5K BP2+11K Orb | Mid Story | Bazz-B TYBW24",
+   "bullets": [
+    "Global 5K BP2+11K Orb",
+    "Mid Story",
+    "Bazz-B TYBW24",
+    "Gin The Past",
+    "Stark Fierce Battle",
+    "KlabID"
+   ],
+   "price": 27.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1404",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global 5K BP2+10K Orb | Mid Story | Bazz-B TYBW24",
+   "bullets": [
+    "Global 5K BP2+10K Orb",
+    "Mid Story",
+    "Bazz-B TYBW24",
+    "Gin The Past",
+    "Ichigo 10th",
+    "KlabID"
+   ],
+   "price": 27.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1403",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global 5K BP2+10K Orb | Mid Story | Isane Xmas24",
+   "bullets": [
+    "Global 5K BP2+10K Orb",
+    "Mid Story",
+    "Isane Xmas24",
+    "Gin The Past",
+    "Aizen 6th",
+    "KlabID"
+   ],
+   "price": 27.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1402",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global 5K BP2+10K Orb | Mid Story | Gremmy Xmas24",
+   "bullets": [
+    "Global 5K BP2+10K Orb",
+    "Mid Story",
+    "Gremmy Xmas24",
+    "Gin The Past",
+    "Aizen 6th",
+    "KlabID"
+   ],
+   "price": 27.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1401",
+   "game": "Bleach: Brave Souls",
+   "title": "BLEACH Brave Souls | [ASIA][IOS/Android/Steam]15,000-16000 Spirit /Starter",
+   "bullets": [
+    "Platform: Android",
+    "[ASIA][IOS/Android/Steam]15,000-16000 Spirit /Starter Account"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1400",
+   "game": "Bleach: Brave Souls",
+   "title": "BLEACH Brave Souls | Automatic Delivery (ASIA) 14,100–15,000 Spirit Orbs",
+   "bullets": [
+    "Platform: Android",
+    "Automatic Delivery (ASIA) 14,100–15,000 Spirit Orbs",
+    "Starter Account",
+    "Returning Player Rewards",
+    "Android",
+    "Ios"
+   ],
+   "price": 9.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1399",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global | 5K BP+11K Orb | Mid Story",
+   "bullets": [
+    "Global",
+    "5K BP+11K Orb",
+    "Mid Story",
+    "Toshir TYBW Zombie",
+    "Yoruichi Xmas22",
+    "Aizen 6th"
+   ],
+   "price": 27.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1398",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global | 6K BP+10K Orb | Mid Story",
+   "bullets": [
+    "Global",
+    "6K BP+10K Orb",
+    "Mid Story",
+    "Mayuri TYBW",
+    "Gin TPV",
+    "KlabID"
+   ],
+   "price": 27.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1397",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Global | 14600-16600+ Spirit Orbs | 20M+ Gold",
+   "bullets": [
+    "Global",
+    "14600-16600+ Spirit Orbs",
+    "20M+ Gold"
+   ],
+   "price": 23.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1396",
+   "game": "Bleach: Brave Souls",
+   "title": "Bleach: Brave Souls | Asia | 20000-30000+ Spirit Orbs | 20M+ Gold",
+   "bullets": [
+    "Asia",
+    "20000-30000+ Spirit Orbs",
+    "20M+ Gold"
+   ],
+   "price": 23.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1395",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Blade ball / 21k Coins / Bladeball",
+   "bullets": [
+    "Blade ball / 21k Coins / Bladeball"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1394",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Blade ball / 21k Coins / Bladeball",
+   "bullets": [
+    "Blade ball / 21k Coins / Bladeball"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1393",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Blade ball / 20k Coins / Bladeball",
+   "bullets": [
+    "Blade ball / 20k Coins / Bladeball"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1392",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Blade ball / 18k Coins / Bladeball",
+   "bullets": [
+    "Blade ball / 18k Coins / Bladeball"
+   ],
+   "price": 10.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1391",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Blade ball / 15k Coins / Bladeball",
+   "bullets": [
+    "Blade ball / 15k Coins / Bladeball"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1390",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Blade ball / 12k Coins / Bladeball",
+   "bullets": [
+    "Blade ball / 12k Coins / Bladeball"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1389",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1388",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1387",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Empty Roblox Account | Leave 14+ Days | Auto-distribution",
+   "bullets": [
+    "Type: Accounts",
+    "In stock: 2 pcs.",
+    "Empty Roblox Account",
+    "Leave 14+ Days",
+    "Auto-distribution"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1386",
+   "game": "Blade Ball",
+   "title": "Blade Ball | Automatic Issue | NEW Roblox ACCOUNT 200+ DAYS | No email attached",
+   "bullets": [
+    "Type: Accounts",
+    "In stock: 38 pcs.",
+    "Automatic Issue",
+    "NEW Roblox ACCOUNT 200+ DAYS",
+    "No email attached",
+    "Warranty"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1385",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | [steam] 1 LVL | Unused STANDARD Version BLACK DESERT",
+   "bullets": [
+    "Server: North America",
+    "Class: Berserker",
+    "[steam] 1 LVL",
+    "Unused STANDARD Version BLACK DESERT ONLINE+Full Access+"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1384",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | [steam] 1 LVL | Unused STANDARD Version BLACK DESERT",
+   "bullets": [
+    "Server: Europe",
+    "Class: Tamer",
+    "[steam] 1 LVL",
+    "Unused STANDARD Version BLACK DESERT ONLINE+Full Access+"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1383",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | Steam | Black Desert Online (EU) | Full Access",
+   "bullets": [
+    "Server: Europe",
+    "Class: Berserker",
+    "Steam",
+    "Black Desert Online (EU)",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1382",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | (WEB Client EU/NA) Black Desert Online | Full Access",
+   "bullets": [
+    "Server: Europe",
+    "Class: Archer",
+    "(WEB Client EU/NA) Black Desert Online",
+    "Full Access"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1381",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | Steam | Black Desert Online Fresh",
+   "bullets": [
+    "Device: PC",
+    "Region: EU",
+    "Steam",
+    "Black Desert Online Fresh"
+   ],
+   "price": 19.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1380",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | Bdo | Steam Fresh",
+   "bullets": [
+    "Device: PC",
+    "Region: EU",
+    "Bdo",
+    "Steam Fresh"
+   ],
+   "price": 14.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1379",
+   "game": "Black Desert Online",
+   "title": "Black Desert Online | Steam | Black Desert Online Fresh",
+   "bullets": [
+    "Device: PC",
+    "Region: EU",
+    "Steam",
+    "Black Desert Online Fresh"
+   ],
+   "price": 19.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1378",
+   "game": "BGMI",
+   "title": "BGMI | Last Stock Bgmi Account | Full | Access",
+   "bullets": [
+    "Last Stock Bgmi Account",
+    "Full",
+    "Access",
+    "Quick",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1377",
+   "game": "BGMI",
+   "title": "BGMI | Hot Selling Bgmi Account | Fresh | Full Access",
+   "bullets": [
+    "Hot Selling Bgmi Account",
+    "Fresh",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1376",
+   "game": "BGMI",
+   "title": "BGMI | BGMI Account | Battle Royale Action | Full Access",
+   "bullets": [
+    "BGMI Account",
+    "Battle Royale Action",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1375",
+   "game": "BGMI",
+   "title": "BGMI | Ready-to-Play Account | Battle Royale | Delivery",
+   "bullets": [
+    "Ready-to-Play Account",
+    "Battle Royale",
+    "Delivery",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1374",
+   "game": "BGMI",
+   "title": "BGMI | Exclusive Bgmi Account | Clean | Full Access",
+   "bullets": [
+    "Exclusive Bgmi Account",
+    "Clean",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1373",
+   "game": "BGMI",
+   "title": "BGMI | High Demand Bgmi Account | Fresh new | Ready to Play",
+   "bullets": [
+    "High Demand Bgmi Account",
+    "Fresh new",
+    "Ready to Play",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1372",
+   "game": "BGMI",
+   "title": "BGMI | Account | Full Access | Unused Profile",
+   "bullets": [
+    "Account",
+    "Full Access",
+    "Unused Profile"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1371",
+   "game": "BGMI",
+   "title": "BGMI | Fresh Account | Full Access",
+   "bullets": [
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1370",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | New Account | Full Acess | Access",
+   "bullets": [
+    "New Account",
+    "Full Acess",
+    "Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1369",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1368",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Bee Swarm 40 Bees | 370K+ Honey",
+   "bullets": [
+    "Bee Swarm 40 Bees",
+    "370K+ Honey"
+   ],
+   "price": 95.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1367",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Bee Swarm 40 Bees | 93K+ Honey",
+   "bullets": [
+    "Bee Swarm 40 Bees",
+    "93K+ Honey"
+   ],
+   "price": 89.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1366",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Bee Swarm Level 30 | 20 Rivels Bees | 41 Keys",
+   "bullets": [
+    "Bee Swarm Level 30",
+    "20 Rivels Bees",
+    "41 Keys",
+    "Jump Panel"
+   ],
+   "price": 84.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1365",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Bee Swarm 27.7M Honey | 171 Tickets | 661 Gumdrops + MM2",
+   "bullets": [
+    "Bee Swarm 27.7M Honey",
+    "171 Tickets",
+    "661 Gumdrops + MM2 Level 22"
+   ],
+   "price": 50.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1364",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | 30 Bees | Blue Hive",
+   "bullets": [
+    "30 Bees",
+    "Blue Hive"
+   ],
+   "price": 17.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1363",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | 10 Bee Swarm Simulator Accounts | All Details Changeable",
+   "bullets": [
+    "10 Bee Swarm Simulator Accounts",
+    "All Details Changeable",
+    "Fresh Accounts"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1362",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Bee Swarm Simulator Account | All Details Changeable",
+   "bullets": [
+    "Bee Swarm Simulator Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1361",
+   "game": "Bee Swarm Simulator",
+   "title": "Bee Swarm Simulator | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1360",
+   "game": "Bedwars",
+   "title": "Bedwars | Your Next Battle Starts Here | Full Access",
+   "bullets": [
+    "Your Next Battle Starts Here",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1359",
+   "game": "Bedwars",
+   "title": "Bedwars | Ready for Battle?",
+   "bullets": [
+    "Ready for Battle?"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1358",
+   "game": "Bedwars",
+   "title": "Bedwars | Hot Deal Just Dropped | Fresh Account",
+   "bullets": [
+    "Hot Deal Just Dropped",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1357",
+   "game": "Bedwars",
+   "title": "Bedwars | Premium Account Deal | Full Access",
+   "bullets": [
+    "Premium Account Deal",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1356",
+   "game": "Bedwars",
+   "title": "Bedwars | Don't Miss This | Fresh Account",
+   "bullets": [
+    "Don't Miss This",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1355",
+   "game": "Bedwars",
+   "title": "Bedwars | High Demand Account | Fresh Account",
+   "bullets": [
+    "High Demand Account",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1354",
+   "game": "Bedwars",
+   "title": "Bedwars | Hot Selling Account | Fresh Account | Full Access",
+   "bullets": [
+    "Hot Selling Account",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1353",
+   "game": "Bedwars",
+   "title": "Bedwars | Check This out | Full Access",
+   "bullets": [
+    "Check This out",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1352",
+   "game": "Bedwars",
+   "title": "Bedwars | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1351",
+   "game": "Bedwars",
+   "title": "Bedwars | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1350",
+   "game": "Battlenet",
+   "title": "Battle.net | Germany | Battle.net Account | Mail Access",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "Germany",
+    "Battle.net Account",
+    "Mail Access",
+    "Cod: Warzone 3.0",
+    "Overwatch 2"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1349",
+   "game": "Battlenet",
+   "title": "Battle.net | Argentina | Battle.net Account | Mail Access",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "Argentina",
+    "Battle.net Account",
+    "Mail Access",
+    "Cod: Warzone 3.0",
+    "Overwatch 2"
+   ],
+   "price": 5.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1348",
+   "game": "Battlenet",
+   "title": "Battlenet | Battle.net Phone Verified Account | Fresh new | Full Access",
+   "bullets": [
+    "Battle.net Phone Verified Account",
+    "Fresh new",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1347",
+   "game": "Battlenet",
+   "title": "Battlenet | Battle.net Phone Verified | Ready-to-Use Account | Full Access",
+   "bullets": [
+    "Battle.net Phone Verified",
+    "Ready-to-Use Account",
+    "Full Access",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1346",
+   "game": "Battlenet",
+   "title": "Battlenet | Battle.net Verified Account | Phone Verified | Full Access",
+   "bullets": [
+    "Battle.net Verified Account",
+    "Phone Verified",
+    "Full Access",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1345",
+   "game": "Battlenet",
+   "title": "Battlenet | Fresh Bnet | Sms Verified",
+   "bullets": [
+    "Fresh Bnet",
+    "Sms Verified"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1344",
+   "game": "Battlenet",
+   "title": "Battle.net | Usa | Battle.net Account | Mail Access",
+   "bullets": [
+    "In stock: 2 pcs.",
+    "Usa",
+    "Battle.net Account",
+    "Mail Access",
+    "Cod: Warzone 3.0",
+    "Overwatch 2"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1343",
+   "game": "Battlenet",
+   "title": "Battle.net | Turkey | Battle.net Account | Mail Access",
+   "bullets": [
+    "In stock: 2 pcs.",
+    "Turkey",
+    "Battle.net Account",
+    "Mail Access",
+    "Cod: Warzone 3.0",
+    "Overwatch 2"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1342",
+   "game": "Battlenet",
+   "title": "Battle.net | Kazakhstan | Battle.net Account | Mail Access",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "Kazakhstan",
+    "Battle.net Account",
+    "Mail Access",
+    "Cod: Warzone 3.0",
+    "Overwatch 2"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1341",
+   "game": "Battlenet",
+   "title": "Battle.net | Ukraine | Battle.net Account | Mail Access",
+   "bullets": [
+    "In stock: 1 pcs.",
+    "Ukraine",
+    "Battle.net Account",
+    "Mail Access",
+    "Cod: Warzone 3.0",
+    "Overwatch 2"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1340",
+   "game": "Battlefield",
+   "title": "Battlefield | Battlefield 1 Revolution | Steam Account Fist Email 0 Hours Fresh",
+   "bullets": [
+    "Platform: PC",
+    "Faction: Battlefield 1",
+    "Battlefield 1 Revolution",
+    "Steam Account Fist Email 0 Hours Fresh Account"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1339",
+   "game": "Battlefield",
+   "title": "Battlefield | [STEAM] Battlefield 6 | Original Mail | Full Access",
+   "bullets": [
+    "Platform: PC",
+    "Faction: Battlefield 6",
+    "[STEAM] Battlefield 6",
+    "Original Mail",
+    "Full Access",
+    "0H Played"
+   ],
+   "price": 42.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1338",
+   "game": "Battlefield",
+   "title": "Battlefield | [EA App/Origin] Battlefield 5 | All Details Changeable",
+   "bullets": [
+    "Series: Battlefield V",
+    "[EA App/Origin] Battlefield 5",
+    "All Details Changeable"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1337",
+   "game": "Battlefield",
+   "title": "Battlefield | [EA App/Origin] Battlefield 1 | All Details Changeable",
+   "bullets": [
+    "Series: Battlefield 1",
+    "[EA App/Origin] Battlefield 1",
+    "All Details Changeable"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1336",
+   "game": "Battlefield",
+   "title": "Battlefield | [EA App/Origin] Battlefield 3 | All Details Changeable",
+   "bullets": [
+    "Series: Battlefield 3",
+    "[EA App/Origin] Battlefield 3",
+    "All Details Changeable"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1335",
+   "game": "Battlefield",
+   "title": "Battlefield | [STEAM] Battlefield 6 | Original Mail | Full Access",
+   "bullets": [
+    "Series: Battlefield 6",
+    "[STEAM] Battlefield 6",
+    "Original Mail",
+    "Full Access",
+    "0H Played",
+    "Can Change Data"
+   ],
+   "price": 40.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1334",
+   "game": "Battlefield",
+   "title": "Battlefield | Steam аккаунт с игрой Battlefield 2042 Elite Edition + родная",
+   "bullets": [
+    "Game: Battlefield 2042",
+    "Platform: PC",
+    "Steam аккаунт с игрой Battlefield 2042 Elite Edition + родная почта"
+   ],
+   "price": 11.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1333",
+   "game": "Battlefield",
+   "title": "Battlefield | Steam аккаунт с игрой Battlefield 2042 + родная почта",
+   "bullets": [
+    "Game: Battlefield 2042",
+    "Platform: PC",
+    "Steam аккаунт с игрой Battlefield 2042 + родная почта"
+   ],
+   "price": 8.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1332",
+   "game": "Battlefield",
+   "title": "Battlefield | Steam аккаунт с игрой Battlefield 5 Definitive Edition + родная",
+   "bullets": [
+    "Game: Battlefield 5",
+    "Platform: PC",
+    "In stock: 6 pcs.",
+    "Steam аккаунт с игрой Battlefield 5 Definitive Edition + родная почта"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1331",
+   "game": "Battlefield",
+   "title": "Battlefield | Steam аккаунт с игрой Battlefield 3 + родная почта",
+   "bullets": [
+    "Game: Battlefield 3",
+    "Platform: PC",
+    "Steam аккаунт с игрой Battlefield 3 + родная почта"
+   ],
+   "price": 6.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1330",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Goldenspin",
+   "bullets": [
+    "Goldenspin"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1329",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Copycat | Oldschool",
+   "bullets": [
+    "Copycat",
+    "Oldschool"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1328",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | 138 Offsale | Fresh Basketball: Zero Account",
+   "bullets": [
+    "138 Offsale",
+    "Fresh Basketball: Zero Account"
+   ],
+   "price": 7.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1327",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | 15 limiteds | 32 lvl | Basketball god",
+   "bullets": [
+    "15 limiteds",
+    "32 lvl",
+    "Basketball god",
+    "Tatlis v1",
+    "King",
+    "Luka doncic"
+   ],
+   "price": 147.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1326",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Hot Selling Account | Fresh Account | Full Access",
+   "bullets": [
+    "Hot Selling Account",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1325",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | High Demand | Fresh Account",
+   "bullets": [
+    "High Demand",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1324",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Super hot Deal | Fresh Account",
+   "bullets": [
+    "Super hot Deal",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1323",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Don't Miss out | Fresh Account",
+   "bullets": [
+    "Don't Miss out",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1322",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Exclusive Offer | Full Access",
+   "bullets": [
+    "Exclusive Offer",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
+  {
+   "id": "1321",
+   "game": "Basketball: Zero",
+   "title": "Basketball: Zero | Premium Deal",
+   "bullets": [
+    "Premium Deal"
+   ],
+   "price": 3.99,
+   "added": "2026-12-11"
+  },
   {
    "id": "1320",
    "game": "Basketball: Zero",
