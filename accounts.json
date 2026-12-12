@@ -1,6 +1,1169 @@
 {
- "updated": "2026-12-12 13:50",
+ "updated": "2026-12-12 16:46",
  "accounts": [
+  {
+   "id": "1945",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 300 Diamonds",
+   "bullets": [
+    "300 Diamonds"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1944",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg Lv | 5-Star Class",
+   "bullets": [
+    "Cyborg Lv",
+    "5-Star Class"
+   ],
+   "price": 10.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1943",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1.000~2.000 Gems/diamonds Account | Premium Account",
+   "bullets": [
+    "1.000~2.000 Gems/diamonds Account",
+    "Premium Account"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1942",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 600~1.000 Gems/diamonds Account | Premium Account",
+   "bullets": [
+    "600~1.000 Gems/diamonds Account",
+    "Premium Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1941",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg class lv 3",
+   "bullets": [
+    "Cyborg class lv 3"
+   ],
+   "price": 20.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1940",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg | Vampire class 5 star ( 914 gem )",
+   "bullets": [
+    "Cyborg",
+    "Vampire class 5 star ( 914 gem )"
+   ],
+   "price": 15.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1939",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 2 Class Pyromaniac | Cyborg",
+   "bullets": [
+    "2 Class Pyromaniac",
+    "Cyborg"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1938",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 99 Nights | 2000-3000 Gems",
+   "bullets": [
+    "99 Nights",
+    "2000-3000 Gems"
+   ],
+   "price": 10.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1937",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Big Game Hunter | Cyborg 5 star ( 645 Gem",
+   "bullets": [
+    "Big Game Hunter",
+    "Cyborg 5 star ( 645 Gem"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1936",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg 5 star class",
+   "bullets": [
+    "Cyborg 5 star class"
+   ],
+   "price": 6.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1935",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Big Game Hunter 5 star",
+   "bullets": [
+    "Big Game Hunter 5 star"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1934",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Roblox 99 Nights in the Forest | Fresh Account | 5",
+   "bullets": [
+    "Roblox 99 Nights in the Forest",
+    "Fresh Account",
+    "5 LETTER ACC : 2g_mg",
+    "Trusted"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1933",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Roblox 99 Nights in the Forest | Fresh Account | 5",
+   "bullets": [
+    "Roblox 99 Nights in the Forest",
+    "Fresh Account",
+    "5 LETTER ACC : d2k_g",
+    "Trusted"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1932",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000–2000 Gems in Inventory | All Details Changeable",
+   "bullets": [
+    "1000–2000 Gems in Inventory",
+    "All Details Changeable"
+   ],
+   "price": 38.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1931",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 600–1000 Gems in Inventory | All Details Changeable",
+   "bullets": [
+    "600–1000 Gems in Inventory",
+    "All Details Changeable"
+   ],
+   "price": 14.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1930",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000–10000 Gems",
+   "bullets": [
+    "1000–10000 Gems"
+   ],
+   "price": 28.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1929",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 99 Nights in the Forest Account | 1000–2000 Gems",
+   "bullets": [
+    "99 Nights in the Forest Account",
+    "1000–2000 Gems"
+   ],
+   "price": 44.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1928",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 99 Nights in the Forest Account | 2000 Gems",
+   "bullets": [
+    "99 Nights in the Forest Account",
+    "2000 Gems"
+   ],
+   "price": 23.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1927",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1750 Gems",
+   "bullets": [
+    "1750 Gems"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1926",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Fresh Account",
+   "bullets": [
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1925",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 99 Nights | 1500 -> 2000 Gems",
+   "bullets": [
+    "99 Nights",
+    "1500 -> 2000 Gems"
+   ],
+   "price": 7.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1924",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Gems",
+   "bullets": [
+    "Gems"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1923",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg Class + Some Extra Gems",
+   "bullets": [
+    "Cyborg Class + Some Extra Gems"
+   ],
+   "price": 30.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1922",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | [Fresh] | 0 Hours | Unverified Email",
+   "bullets": [
+    "[Fresh]",
+    "0 Hours",
+    "Unverified Email",
+    "Full Access",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1921",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 700-900 Gems | Full Access",
+   "bullets": [
+    "700-900 Gems",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1920",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 700-800 Gems | Full Access",
+   "bullets": [
+    "700-800 Gems",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1919",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 600+ Diamonds",
+   "bullets": [
+    "600+ Diamonds"
+   ],
+   "price": 8.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1918",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg + Vampire + Necromancer + Pyromaniac + Big",
+   "bullets": [
+    "Cyborg + Vampire + Necromancer + Pyromaniac + Big Game Hunter (5 Class 5 Star)"
+   ],
+   "price": 18.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1917",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Vampire Class 5 star",
+   "bullets": [
+    "Vampire Class 5 star"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1916",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg Class 5 star",
+   "bullets": [
+    "Cyborg Class 5 star"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1915",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 6k Gems in Inventory | Full Access | 100% Safe",
+   "bullets": [
+    "6k Gems in Inventory",
+    "Full Access",
+    "100% Safe"
+   ],
+   "price": 99.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1914",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 5k Gems in Inventory | Full Access | 100% Safe",
+   "bullets": [
+    "5k Gems in Inventory",
+    "Full Access",
+    "100% Safe"
+   ],
+   "price": 59.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1913",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 3k Gems in Inventory | Full Access | 100% Safe",
+   "bullets": [
+    "3k Gems in Inventory",
+    "Full Access",
+    "100% Safe"
+   ],
+   "price": 55.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1912",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 2k Gems in Inventory | Full Access | 100% Safe",
+   "bullets": [
+    "2k Gems in Inventory",
+    "Full Access",
+    "100% Safe"
+   ],
+   "price": 40.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1911",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 600–1400 Gems in Inventory | Full Access",
+   "bullets": [
+    "600–1400 Gems in Inventory",
+    "Full Access"
+   ],
+   "price": 17.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1910",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg | Necromancer | 121 Max Days",
+   "bullets": [
+    "Cyborg",
+    "Necromancer",
+    "121 Max Days",
+    "Badge 19"
+   ],
+   "price": 22.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1909",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 725+ Gems | 120+ Days Survived",
+   "bullets": [
+    "725+ Gems",
+    "120+ Days Survived"
+   ],
+   "price": 20.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1908",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg | Alien | Fire Bandit",
+   "bullets": [
+    "Cyborg",
+    "Alien",
+    "Fire Bandit"
+   ],
+   "price": 20.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1907",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000+ Gems",
+   "bullets": [
+    "1000+ Gems"
+   ],
+   "price": 20.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1906",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 600+ Gems | 50+ Days",
+   "bullets": [
+    "600+ Gems",
+    "50+ Days"
+   ],
+   "price": 14.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1905",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 500–999 Gems",
+   "bullets": [
+    "500–999 Gems"
+   ],
+   "price": 14.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1904",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 120–200 Gems | 400–500 Days",
+   "bullets": [
+    "120–200 Gems",
+    "400–500 Days"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1903",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg Class 5 Star + 1000 Gem | [ Cheapest]",
+   "bullets": [
+    "Cyborg Class 5 Star + 1000 Gem",
+    "[ Cheapest]"
+   ],
+   "price": 29.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1902",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Cyborg Class 5 Star + 1000 Gem | [ Cheapest]",
+   "bullets": [
+    "Cyborg Class 5 Star + 1000 Gem",
+    "[ Cheapest]"
+   ],
+   "price": 29.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1901",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 138 Offsale | Fresh 99 Nights in the Forest Account",
+   "bullets": [
+    "138 Offsale",
+    "Fresh 99 Nights in the Forest Account"
+   ],
+   "price": 7.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1900",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 112 Days | 166 Diamonds",
+   "bullets": [
+    "112 Days",
+    "166 Diamonds"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1899",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 113 Days | 131 Diamonds",
+   "bullets": [
+    "113 Days",
+    "131 Diamonds"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1898",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 107 Days | 143 Diamonds",
+   "bullets": [
+    "107 Days",
+    "143 Diamonds"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1897",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 113 Days | 176 Diamonds",
+   "bullets": [
+    "113 Days",
+    "176 Diamonds"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1896",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 57 Diamonds",
+   "bullets": [
+    "57 Diamonds"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1895",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 47 days | Fire bandit | Chef",
+   "bullets": [
+    "47 days",
+    "Fire bandit",
+    "Chef",
+    "Gambler",
+    "Lumberjack",
+    "Alien"
+   ],
+   "price": 57.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1894",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Base defender | Camper | 57 diamonds",
+   "bullets": [
+    "Base defender",
+    "Camper",
+    "57 diamonds"
+   ],
+   "price": 24.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1893",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Medic | Camper | 10 diamonds",
+   "bullets": [
+    "Medic",
+    "Camper",
+    "10 diamonds"
+   ],
+   "price": 24.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1892",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 308 days | 51 diamonds | Alien",
+   "bullets": [
+    "308 days",
+    "51 diamonds",
+    "Alien",
+    "Gambler",
+    "Medic",
+    "Cook"
+   ],
+   "price": 21.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1891",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 494 days | Farmer | Alien",
+   "bullets": [
+    "494 days",
+    "Farmer",
+    "Alien",
+    "Base defender",
+    "Chef",
+    "Snowman"
+   ],
+   "price": 21.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1890",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 219 days | Fire bandit | Zookepeer",
+   "bullets": [
+    "219 days",
+    "Fire bandit",
+    "Zookepeer",
+    "Scavenger",
+    "Alien",
+    "Cook"
+   ],
+   "price": 18.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1889",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 155 days | Poison master | Alien",
+   "bullets": [
+    "155 days",
+    "Poison master",
+    "Alien",
+    "Medic",
+    "Camper",
+    "37 diamonds"
+   ],
+   "price": 18.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1888",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Shoes-sneakers-left-gray | Winter skies beanie",
+   "bullets": [
+    "Shoes-sneakers-left-gray",
+    "Winter skies beanie",
+    "Backflip",
+    "More offsale items"
+   ],
+   "price": 18.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1887",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 153 days | Alien | Camper",
+   "bullets": [
+    "153 days",
+    "Alien",
+    "Camper",
+    "Base defender",
+    "Medic",
+    "11 diamonds"
+   ],
+   "price": 15.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1886",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 283 days | Ranger | Medic",
+   "bullets": [
+    "283 days",
+    "Ranger",
+    "Medic",
+    "Scavenger",
+    "Fisherman",
+    "Cook"
+   ],
+   "price": 15.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1885",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 405 days | Gambler | Camper",
+   "bullets": [
+    "405 days",
+    "Gambler",
+    "Camper",
+    "Cook",
+    "Medic"
+   ],
+   "price": 15.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1884",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 325 days | Alien | Camper",
+   "bullets": [
+    "325 days",
+    "Alien",
+    "Camper",
+    "Cook",
+    "36 diamonds"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1883",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 315 days | Alien | Scavenger",
+   "bullets": [
+    "315 days",
+    "Alien",
+    "Scavenger",
+    "10 diamonds"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1882",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 382 days | Alien | Camper",
+   "bullets": [
+    "382 days",
+    "Alien",
+    "Camper",
+    "Scavenger"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1881",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 131 days | Gambler | Camper",
+   "bullets": [
+    "131 days",
+    "Gambler",
+    "Camper"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1880",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Brute | Cook | 52 diamonds",
+   "bullets": [
+    "Brute",
+    "Cook",
+    "52 diamonds"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1879",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 97 days | 64 diamonds",
+   "bullets": [
+    "97 days",
+    "64 diamonds"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1878",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Ranger | 28 diamonds",
+   "bullets": [
+    "Ranger",
+    "28 diamonds"
+   ],
+   "price": 12.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1877",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 106 days | Camper | Base defender",
+   "bullets": [
+    "106 days",
+    "Camper",
+    "Base defender",
+    "Cook",
+    "Medic",
+    "63 diamonds"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1876",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 130 days | Ranger | Camper",
+   "bullets": [
+    "130 days",
+    "Ranger",
+    "Camper",
+    "Medic",
+    "Scavenger",
+    "Support"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1875",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 45 days | Scavenger | Camper",
+   "bullets": [
+    "45 days",
+    "Scavenger",
+    "Camper",
+    "26 diamonds"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1874",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 148 days | Alien | Medic",
+   "bullets": [
+    "148 days",
+    "Alien",
+    "Medic",
+    "50 diamonds"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1873",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 143 days | 87 diamonds",
+   "bullets": [
+    "143 days",
+    "87 diamonds"
+   ],
+   "price": 9.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1872",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 100 Days OLD | 99 Nights in the Forest Account | Fresh",
+   "bullets": [
+    "100 Days OLD",
+    "99 Nights in the Forest Account",
+    "Fresh",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1871",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | NEW Account | Full Access | Ready to Play",
+   "bullets": [
+    "NEW Account",
+    "Full Access",
+    "Ready to Play"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1870",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Last Stock 99 Nights in the Forest Account | Full",
+   "bullets": [
+    "Last Stock 99 Nights in the Forest Account",
+    "Full Access",
+    "Quick Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1869",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | High Demand 99 Nights in the Forest Account | Fresh",
+   "bullets": [
+    "High Demand 99 Nights in the Forest Account",
+    "Fresh new",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1868",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 150+ Days old | Night Survival Adventure | Fresh",
+   "bullets": [
+    "150+ Days old",
+    "Night Survival Adventure",
+    "Fresh Account",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1867",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 200+ Days old | Night Survival Adventure | Fresh",
+   "bullets": [
+    "200+ Days old",
+    "Night Survival Adventure",
+    "Fresh Account",
+    "Delivery"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1866",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 20–80% off | Fresh Account | Full Access",
+   "bullets": [
+    "20–80% off",
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1865",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Fresh Account | Full Access",
+   "bullets": [
+    "Fresh Account",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1864",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Hot Selling 99 Nights in the Forest Account | Fresh",
+   "bullets": [
+    "Hot Selling 99 Nights in the Forest Account",
+    "Fresh",
+    "Full Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1863",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Exclusive 99 Nights in the Forest Account | Clean",
+   "bullets": [
+    "Exclusive 99 Nights in the Forest Account",
+    "Clean",
+    "Full",
+    "Access"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1862",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000 + Gems",
+   "bullets": [
+    "1000 + Gems"
+   ],
+   "price": 28.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1861",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 3 max LVL | POISON MASTER Class (5 Stars)+100-500",
+   "bullets": [
+    "3 max LVL",
+    "POISON MASTER Class (5 Stars)+100-500 GEMS+Full Access+"
+   ],
+   "price": 26.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1860",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 3 max LVL | ALIEN Class+20-50 Gems / Nights & Full",
+   "bullets": [
+    "3 max LVL",
+    "ALIEN Class+20-50 Gems / Nights & Full Access"
+   ],
+   "price": 26.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1859",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000-2000 Gems",
+   "bullets": [
+    "1000-2000 Gems"
+   ],
+   "price": 38.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1858",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 3 max LVL | POISON MASTER Class (5 Stars)+100-500",
+   "bullets": [
+    "3 max LVL",
+    "POISON MASTER Class (5 Stars)+100-500 GEMS+Full Access+"
+   ],
+   "price": 26.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1857",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000-1499 Nights (days) survive+20-100 Gems+badges+",
+   "bullets": [
+    "1000-1499 Nights (days) survive+20-100 Gems+badges+"
+   ],
+   "price": 25.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1856",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1855",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 400+ Nights | 4 Five-Star Classes | 1000+ Gems",
+   "bullets": [
+    "400+ Nights",
+    "4 Five-Star Classes",
+    "1000+ Gems"
+   ],
+   "price": 86.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1854",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 2,000 Gems",
+   "bullets": [
+    "2,000 Gems"
+   ],
+   "price": 29.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1853",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 850+ Gems | 120+ Days Survived",
+   "bullets": [
+    "850+ Gems",
+    "120+ Days Survived"
+   ],
+   "price": 26.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1852",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Gunslinger | Cyborg | 125 Gems",
+   "bullets": [
+    "Gunslinger",
+    "Cyborg",
+    "125 Gems",
+    "520 Max Days",
+    "Badge 30"
+   ],
+   "price": 22.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1851",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 725+ Gems | 120+ Days Survived",
+   "bullets": [
+    "725+ Gems",
+    "120+ Days Survived"
+   ],
+   "price": 20.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1850",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 1000+ Gems",
+   "bullets": [
+    "1000+ Gems"
+   ],
+   "price": 20.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1849",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Account 600 | 900 Diamond | Clean Account No Email",
+   "bullets": [
+    "Account 600",
+    "900 Diamond",
+    "Clean Account No Email"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1848",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 10 99 Nights in the Forest Accounts | All Details",
+   "bullets": [
+    "10 99 Nights in the Forest Accounts",
+    "All Details Changeable",
+    "Fresh Accounts"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1847",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | 99 Nights in the Forest Account | All Details",
+   "bullets": [
+    "99 Nights in the Forest Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1846",
+   "game": "99 Nights in the Forest",
+   "title": "99 Nights in the Forest | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
   {
    "id": "1845",
    "game": "Fortnite",
