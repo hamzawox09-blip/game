@@ -35,11 +35,11 @@ button{cursor:pointer}
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:9px;font:700 22px "Chakra Petch",sans-serif;text-decoration:none;color:var(--ink)}
-.links{display:flex;gap:4px;flex-wrap:wrap;margin-right:auto}
+.links{display:flex;gap:4px;flex-wrap:wrap}.gs{position:relative;flex:1 1 220px;max-width:340px;margin-left:auto;display:flex;align-items:center}.gs>svg{position:absolute;left:12px;color:var(--mute);pointer-events:none}.gs input{width:100%;min-height:44px;padding:0 14px 0 38px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}.gsl{position:absolute;top:calc(100% + 6px);left:0;right:0;max-height:min(60vh,360px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px #0003;padding:6px;z-index:30}.gsl a{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none}.gsl a:hover,.gsl a.on{background:var(--bg)}.gsl small{color:var(--mute)}.gsl p{margin:0;padding:10px 12px;color:var(--mute)}
 .links a{padding:10px 12px;border-radius:8px;color:var(--mute);text-decoration:none;font-weight:500}
 .links a:hover{color:var(--ink);background:var(--card)}
 .cnt{background:var(--lime);color:var(--limeink);border-radius:99px;padding:0 8px;font-size:13px;font-weight:700}
-@media(max-width:700px){.links{display:none}.nav .wrap{justify-content:space-between;flex-wrap:nowrap;gap:8px}.nav .btn{padding:0 12px}.logo{font-size:20px}}
+@media(max-width:700px){.links{display:none}.nav .wrap{justify-content:space-between;flex-wrap:wrap;gap:8px}.gs{order:9;flex:1 1 100%;max-width:none;margin-left:0}.nav .wrap{padding:8px 12px}.nav .btn{padding:0 10px;font-size:14px}.logo{font-size:18px;gap:6px;margin-right:auto}}@media(max-width:400px){.logo{font-size:16px}.logo svg{width:24px;height:24px}.nav .btn{padding:0 8px;font-size:13px;min-height:40px}.nav .wrap{gap:6px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -47,6 +47,7 @@ button{cursor:pointer}
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="GameBodo home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9v14L16 30 3 23V9z" fill="#2f5bff"/><path d="M16 8l7 4v8l-7 4-7-4v-8z" fill="#c6ff3d"/><path d="M16 8v16l7-4v-8z" fill="#10121a" opacity=".18"/></svg>GameBodo</a>
   <nav class="links" aria-label="Main"><a href="#shop">Accounts</a><a href="#how">How it works</a><a href="#sell">Sell an account</a><a href="#faq">FAQ</a></nav>
+  <div class="gs" id="gs"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gsq" type="search" placeholder="Search a game…" aria-label="Search a game" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="gsl"><div class="gsl" id="gsl" role="listbox" hidden></div></div>
   <a class="btn wa" href="https://wa.me/212608141626" target="_blank" rel="noopener">WhatsApp</a>
   <button class="btn" id="openCart" aria-label="Open cart">Cart <span class="cnt" id="cnt">0</span></button>
 </div></header>
@@ -252,6 +253,22 @@ function seo(a){const g=S.g,n=ALL.filter(x=>!g||x.game===g).length;
  const items=ALL.filter(x=>!g||x.game===g).slice(0,24).map((x,i)=>({"@type":"ListItem","position":i+1,"name":x.title}));
  const crumbs={"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GameBodo","item":ORIGIN+"/"}].concat(g?[{"@type":"ListItem","position":2,"name":g+" accounts","item":u}]:[])};
  ld.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[crumbs].concat(items.length?[{"@type":"ItemList","name":(g||"Game")+" accounts","itemListElement":items}]:[])})}
+function gsFind(q){const k=nk(q);if(!k)return[];const c={};ALL.forEach(x=>c[x.game]=(c[x.game]||0)+1);
+ const all=CATS.concat([...new Set(ALL.map(a=>a.game))].filter(g=>!CATS.includes(g)));
+ const hit=new Set(Object.keys(ALIAS).filter(a=>a.includes(k)).map(a=>ALIAS[a]));
+ const m=all.filter(g=>nk(g).includes(k)||hit.has(g));
+ return m.sort((a,b)=>(nk(b).startsWith(k)-nk(a).startsWith(k))||((c[b]||0)-(c[a]||0))||a.localeCompare(b)).slice(0,8).map(g=>[g,c[g]||0])}
+function gsDraw(){const q=$("#gsq").value.trim(),l=$("#gsl");if(!q){l.hidden=true;$("#gsq").setAttribute("aria-expanded","false");return}
+ const r=gsFind(q);l.innerHTML=r.length?r.map(([g,n],i)=>`<a href="${urlOf(g)}" data-g="${esc(g)}" role="option"${i?"":' class="on"'}>${esc(g)} <small>${n} ${n===1?"account":"accounts"}</small></a>`).join(""):`<p>No game found. Ask us on WhatsApp.</p>`;l.hidden=false;$("#gsq").setAttribute("aria-expanded","true")}
+function gsGo(g){$("#gsq").value="";$("#gsl").hidden=true;S.g=g;S.shown=24;try{history.pushState({},"",urlOf(g))}catch(_){}tabs();render();$("#shop").scrollIntoView({behavior:"smooth"})}
+$("#gsq").addEventListener("input",gsDraw);$("#gsq").addEventListener("focus",gsDraw);
+$("#gsq").addEventListener("keydown",e=>{const l=$("#gsl");const it=[...l.querySelectorAll("a")];let i=it.findIndex(x=>x.classList.contains("on"));
+ if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!it.length)return;it[i]&&it[i].classList.remove("on");i=(i+(e.key==="ArrowDown"?1:-1)+it.length)%it.length;it[i].classList.add("on");it[i].scrollIntoView({block:"nearest"})}
+ else if(e.key==="Enter"){e.preventDefault();const t=it[Math.max(i,0)];if(t)gsGo(t.dataset.g)}
+ else if(e.key==="Escape"){l.hidden=true;$("#gsq").blur()}});
+$("#gsl").addEventListener("mousedown",e=>{const a=e.target.closest("a[data-g]");if(!a)return;e.preventDefault();gsGo(a.dataset.g)});
+$("#gsl").addEventListener("click",e=>{if(e.target.closest("a"))e.preventDefault()});
+document.addEventListener("click",e=>{if(!e.target.closest("#gs"))$("#gsl").hidden=true});
 function glinks(){$("#glinks").innerHTML=CATS.concat([...new Set(ALL.map(a=>a.game))].filter(g=>!CATS.includes(g))).map(g=>`<a href="${urlOf(g)}" data-g="${esc(g)}">${esc(g)} accounts</a>`).join("")}
 function render(){const a=list();seo(a);
  $("#count").textContent=a.length+(a.length===1?" account":" accounts");$("#upd").textContent=UPD?"Updated "+UPD:"";
