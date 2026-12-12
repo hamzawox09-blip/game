@@ -1,6 +1,1125 @@
 {
- "updated": "2026-12-11 00:22",
+ "updated": "2026-12-12 13:45",
  "accounts": [
+  {
+   "id": "1745",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Bloodrot La Secret Combinasion",
+   "bullets": [
+    "Bloodrot La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1744",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Cyber La Secret Combinasion",
+   "bullets": [
+    "Cyber La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1743",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Lava La Secret Combinasion",
+   "bullets": [
+    "Lava La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1742",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Galaxy La Secret Combinasion",
+   "bullets": [
+    "Galaxy La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1741",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Radioactive La Secret Combinasion",
+   "bullets": [
+    "Radioactive La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1740",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Cursed La Secret Combinasion",
+   "bullets": [
+    "Cursed La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1739",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Candy La Secret Combinasion",
+   "bullets": [
+    "Candy La Secret Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1738",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Chillin Chili",
+   "bullets": [
+    "Chillin Chili"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1737",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Festive 67",
+   "bullets": [
+    "Festive 67"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1736",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Celularcini Viciosini",
+   "bullets": [
+    "Celularcini Viciosini"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1735",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Flying Dutchman",
+   "bullets": [
+    "Flying Dutchman"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1734",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Gear Blackhole Bomb",
+   "bullets": [
+    "Gear Blackhole Bomb"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1733",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Steakini Fattini",
+   "bullets": [
+    "Steakini Fattini"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1732",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Money Money Bros",
+   "bullets": [
+    "Money Money Bros"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1731",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | John Doe",
+   "bullets": [
+    "John Doe"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1730",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Gear Lava Blaster",
+   "bullets": [
+    "Gear Lava Blaster"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1729",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Scorpino Coasterino",
+   "bullets": [
+    "Scorpino Coasterino"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1728",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Raccooni Jandelini",
+   "bullets": [
+    "Raccooni Jandelini"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1727",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Gear Yin-Yang Lamp",
+   "bullets": [
+    "Gear Yin-Yang Lamp"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1726",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Nachorilla",
+   "bullets": [
+    "Nachorilla"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1725",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Los Planitos",
+   "bullets": [
+    "Los Planitos"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1724",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Money Money Reindeer",
+   "bullets": [
+    "Money Money Reindeer"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1723",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Nacho Spyder",
+   "bullets": [
+    "Nacho Spyder"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1722",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Futbolini Skatini",
+   "bullets": [
+    "Futbolini Skatini"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1721",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Gobblino Uniciclino",
+   "bullets": [
+    "Gobblino Uniciclino"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1720",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Spinny Hammy",
+   "bullets": [
+    "Spinny Hammy"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1719",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Gear Demon Head",
+   "bullets": [
+    "Gear Demon Head"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1718",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Unclito Samito",
+   "bullets": [
+    "Unclito Samito"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1717",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Tukanno Bananno",
+   "bullets": [
+    "Tukanno Bananno"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1716",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Trenostruzzo Turbo 4000",
+   "bullets": [
+    "Trenostruzzo Turbo 4000"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1715",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Quesadillo Vampiro",
+   "bullets": [
+    "Quesadillo Vampiro"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1714",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Bacuru and Egguru",
+   "bullets": [
+    "Bacuru and Egguru"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1713",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Mieteteira Bicicleteira",
+   "bullets": [
+    "Mieteteira Bicicleteira"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1712",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Los Combinasionas",
+   "bullets": [
+    "Los Combinasionas"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1711",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | La Grande Combinasion",
+   "bullets": [
+    "La Grande Combinasion"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1710",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Nuclearo Dinossauro",
+   "bullets": [
+    "Nuclearo Dinossauro"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1709",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Las Capuchinas",
+   "bullets": [
+    "Las Capuchinas"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1708",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Mariachi Corazoni",
+   "bullets": [
+    "Mariachi Corazoni"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1707",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Los Burritos",
+   "bullets": [
+    "Los Burritos"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1706",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | 138 Offsale | Fresh Steal a Brainrot Account",
+   "bullets": [
+    "138 Offsale",
+    "Fresh Steal a Brainrot Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1705",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Over POWER Account | Rebirth 18 | 20 skin Base",
+   "bullets": [
+    "Over POWER Account",
+    "Rebirth 18",
+    "20 skin Base",
+    "27 Space",
+    "43 Weapon"
+   ],
+   "price": 8.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1704",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 19 [MAX REBITH] Base RAINBOW | 46 Weapon | 3",
+   "bullets": [
+    "Account Rebirth 19 [MAX REBITH] Base RAINBOW",
+    "46 Weapon",
+    "3 Floor",
+    "28 Space Brainrot"
+   ],
+   "price": 8.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1703",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 With 3 skin Base cyber phantom YIN-YANG",
+   "bullets": [
+    "Account Rebirth 17 With 3 skin Base cyber phantom YIN-YANG",
+    "26 Space Brainrot",
+    "40 Weapon",
+    "3 Floor"
+   ],
+   "price": 7.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1702",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Over POWER Account | Rebirth 16 | 20 skin Base",
+   "bullets": [
+    "Over POWER Account",
+    "Rebirth 16",
+    "20 skin Base",
+    "25 Space",
+    "39 Weapon"
+   ],
+   "price": 6.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1701",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 With 5 skin Base DIVINE CURSED",
+   "bullets": [
+    "Account Rebirth 17 With 5 skin Base DIVINE CURSED RADIOACTIVE CYBER YIN-YANG",
+    "26 Space Brainrot",
+    "40 Weapon",
+    "3 Floor"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1700",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 | 8 Skin Base | Divine Cursed Yinyang",
+   "bullets": [
+    "Account Rebirth 17",
+    "8 Skin Base",
+    "Divine Cursed Yinyang Galaxy Rainbow Phantom Radioactive Cyber",
+    "40 Weapon",
+    "3 Floor",
+    "25 Space Brainrot"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1699",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 With 2 skin Base RAINBOW YIN-YANG | 26",
+   "bullets": [
+    "Account Rebirth 17 With 2 skin Base RAINBOW YIN-YANG",
+    "26 Space Brainrot",
+    "40 Weapon",
+    "3 Floor"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1698",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 19 With Base DIVINE 42 weapon and 28 Space",
+   "bullets": [
+    "Account Rebirth 19 With Base DIVINE 42 weapon and 28 Space Brainrot"
+   ],
+   "price": 5.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1697",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 19 With Base GALAXY 42 weapon and 28 Space",
+   "bullets": [
+    "Account Rebirth 19 With Base GALAXY 42 weapon and 28 Space Brainrot"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1696",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 With 3 skin Base phantom YIN-YANG cursed",
+   "bullets": [
+    "Account Rebirth 15 With 3 skin Base phantom YIN-YANG cursed",
+    "24 Space Brainrot",
+    "38 Weapon",
+    "3 Floor"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1695",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 With 3 skin Base RAINBOW DIVINE",
+   "bullets": [
+    "Account Rebirth 16 With 3 skin Base RAINBOW DIVINE RADIOACTIVE",
+    "25 Space Brainrot",
+    "39 Weapon",
+    "3 Floor"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1694",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 With 2 skin Base RADIOACTIVE CYBER | 26",
+   "bullets": [
+    "Account Rebirth 17 With 2 skin Base RADIOACTIVE CYBER",
+    "26 Space Brainrot",
+    "40 Weapon",
+    "3 Floor"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1693",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 Base DIVINE and 27 Space Brainrot 41",
+   "bullets": [
+    "Account Rebirth 18 Base DIVINE and 27 Space Brainrot 41 Weapon"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1692",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 Base Galaxy and 27 Space Brainrot 41",
+   "bullets": [
+    "Account Rebirth 18 Base Galaxy and 27 Space Brainrot 41 Weapon"
+   ],
+   "price": 4.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1691",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 With 2 skin Base RADIOACTIVE CYBER | 25",
+   "bullets": [
+    "Account Rebirth 16 With 2 skin Base RADIOACTIVE CYBER",
+    "25 Space Brainrot",
+    "39 Weapon",
+    "3 Floor"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1690",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1689",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1688",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1687",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 Base CYBER and 27 Space Brainrot 41 Weapon",
+   "bullets": [
+    "Account Rebirth 18 Base CYBER and 27 Space Brainrot 41 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1686",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 With RAINBOW Base | + Index og",
+   "bullets": [
+    "Account Rebirth 11 With RAINBOW Base",
+    "+ Index og",
+    "(Headless Horseman)",
+    "30 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1685",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 19 (Max Rebith) | 42 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 19 (Max Rebith)",
+    "42 Weapon",
+    "3 Floor",
+    "28 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1684",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 + 2 Skin Rainbow & Radioactive | 39",
+   "bullets": [
+    "Account Rebirth 16 + 2 Skin Rainbow & Radioactive",
+    "39 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1683",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | 15 REBIRTHS + 10 TRILLION $ Money + Full Access + ⸱ Steal a",
+   "bullets": [
+    "Level: 15+",
+    "Level 2: 1 Bil+",
+    "Level 3: 4 or below",
+    "15 REBIRTHS + 10 TRILLION $ Money + Full Access + ⸱ Steal a Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1682",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | [ 4.4k R**** SPENT R***** ACC ] Steal a Brainrot | 10",
+   "bullets": [
+    "Level: 10+",
+    "Level 2: <10 Mil",
+    "Level 3: 4 or below",
+    "[ 4.4k R**** SPENT R***** ACC ] Steal a Brainrot",
+    "10 Rebirths + Many Tools +Other things"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1681",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | 13 Rebirths + 100 Billion | 2 TRILLION $ Money + Full Access",
+   "bullets": [
+    "Level: 10+",
+    "Level 2: 1 Bil+",
+    "Level 3: 4 or below",
+    "13 Rebirths + 100 Billion",
+    "2 TRILLION $ Money + Full Access +"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1680",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | 10x Taco Lucky Block + Full Access +",
+   "bullets": [
+    "Level: 1+",
+    "Level 2: <10 Mil",
+    "Level 3: 4 or below",
+    "10x Taco Lucky Block + Full Access +"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1679",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 Base RADIOACTIVE and 27 Space Brainrot 41",
+   "bullets": [
+    "Account Rebirth 18 Base RADIOACTIVE and 27 Space Brainrot 41 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1678",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 + INDEX Headless Horseman | + 3 OG (",
+   "bullets": [
+    "Account Rebirth 11 + INDEX Headless Horseman",
+    "+ 3 OG ( Strawberry Elephant",
+    "Skibidi Toilet",
+    "John Pork)",
+    "31 Weapon",
+    "3 Floor"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1677",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 Base Yin-Yang and 27 Space Brainrot 41",
+   "bullets": [
+    "Account Rebirth 18 Base Yin-Yang and 27 Space Brainrot 41 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1676",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 With Galaxy Base | + Index og | (Headless",
+   "bullets": [
+    "Account Rebirth 11 With Galaxy Base",
+    "+ Index og",
+    "(Headless Horseman)",
+    "30 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1675",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebith 15 Base RAINBOW | 38 Weapon | 23 Space",
+   "bullets": [
+    "Account Rebith 15 Base RAINBOW",
+    "38 Weapon",
+    "23 Space Brainrot",
+    "3 Floor"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1674",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 Skin Base Summer honey bee valentine",
+   "bullets": [
+    "Account Rebirth 18 Skin Base Summer honey bee valentine aquatic (4skin)",
+    "3 Floor 27 Space Brainrot 41 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1673",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 With RadioActive Base | + Index og",
+   "bullets": [
+    "Account Rebirth 11 With RadioActive Base",
+    "+ Index og",
+    "(Headless Horseman)",
+    "30 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1672",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 Base skin CYBER and 24 Space Brainrot 38",
+   "bullets": [
+    "Account Rebirth 15 Base skin CYBER and 24 Space Brainrot 38 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1671",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 18 | 41 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 18",
+    "41 Weapon",
+    "3 Floor",
+    "27 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1670",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 With Base Divine | 40 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 17 With Base Divine",
+    "40 Weapon",
+    "3 Floor",
+    "26 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1669",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 With Base Galaxy and 25 Space Brainrot",
+   "bullets": [
+    "Account Rebirth 16 With Base Galaxy and 25 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1668",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 | + Index og | (Headless Horseman)",
+   "bullets": [
+    "Account Rebirth 11",
+    "+ Index og",
+    "(Headless Horseman)",
+    "30 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1667",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 With BASE PHANTOM | 38 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 15 With BASE PHANTOM",
+    "38 Weapon",
+    "3 Floor",
+    "24 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1666",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 With Base Radioactive and 25 Space",
+   "bullets": [
+    "Account Rebirth 16 With Base Radioactive and 25 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1665",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 17 | 40 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 17",
+    "40 Weapon",
+    "3 Floor",
+    "26 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1664",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 With Base DIVINE and 25 Space Brainrot",
+   "bullets": [
+    "Account Rebirth 16 With Base DIVINE and 25 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1663",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 Base skin GALAXY and 24 Space Brainrot 38",
+   "bullets": [
+    "Account Rebirth 15 Base skin GALAXY and 24 Space Brainrot 38 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1662",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 With 2 skin Base Divine | Cursed | 31",
+   "bullets": [
+    "Account Rebirth 11 With 2 skin Base Divine",
+    "Cursed",
+    "31 Weapon",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1661",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 With Base RADIOACTIVE and 3 Floor 23",
+   "bullets": [
+    "Account Rebirth 15 With Base RADIOACTIVE and 3 Floor 23 Space Brainrot 38 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1660",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 With Base DIVINE and 3 Floor 23 Space",
+   "bullets": [
+    "Account Rebirth 15 With Base DIVINE and 3 Floor 23 Space Brainrot 38 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1659",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 | 5 Charracter Username | 39 Weapon",
+   "bullets": [
+    "Account Rebirth 16",
+    "5 Charracter Username",
+    "39 Weapon",
+    "3 Floor",
+    "25 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1658",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 With Base skin HAUNTED | 24 Space for",
+   "bullets": [
+    "Account Rebirth 15 With Base skin HAUNTED",
+    "24 Space for Brainrot",
+    "38 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1657",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 Base skin YIN-YANG and 20 Space Brainrot",
+   "bullets": [
+    "Account Rebirth 11 Base skin YIN-YANG and 20 Space Brainrot 30 Weapon"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1656",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 | Skin Base RADIOACTIVE | 31 Weapon",
+   "bullets": [
+    "Account Rebirth 11",
+    "Skin Base RADIOACTIVE",
+    "31 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1655",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 16 | 39 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 16",
+    "39 Weapon",
+    "3 Floor",
+    "25 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1654",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 | 5 Letters User | 30 Weapon",
+   "bullets": [
+    "Account Rebirth 11",
+    "5 Letters User",
+    "30 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1653",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 15 | 38 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 15",
+    "38 Weapon",
+    "3 Floor",
+    "24 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1652",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Fresh Account Rebirth 0 Base HAUNTED BASE",
+   "bullets": [
+    "Fresh Account Rebirth 0 Base HAUNTED BASE"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1651",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account Rebirth 11 | 30 Weapon | 3 Floor",
+   "bullets": [
+    "Account Rebirth 11",
+    "30 Weapon",
+    "3 Floor",
+    "20 Space Brainrot"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1650",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | 11 rebirth | 3 floor | 22t cash",
+   "bullets": [
+    "11 rebirth",
+    "3 floor",
+    "22t cash"
+   ],
+   "price": 7.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1649",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | 15 Rebirth",
+   "bullets": [
+    "15 Rebirth"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1648",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1647",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Steal a Brainrot Account | All Details Changeable | Fresh",
+   "bullets": [
+    "Steal a Brainrot Account",
+    "All Details Changeable",
+    "Fresh Account"
+   ],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
+  {
+   "id": "1646",
+   "game": "Steal a Brainrot",
+   "title": "Steal a Brainrot | Account",
+   "bullets": [],
+   "price": 3.99,
+   "added": "2026-12-12"
+  },
   {
    "id": "1645",
    "game": "DayZ",
